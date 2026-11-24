@@ -1,0 +1,30 @@
+{
+  "structures": [
+    {
+      "structure": "runeterra:wayfarer_inn",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:caravan_market",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:training_yard",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:guild_library",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 31,
+    "separation": 15,
+    "salt": 92476387,
+    "exclusion_zone": {
+      "other_set": "runeterra:mentor_homes",
+      "chunk_count": 11
+    }
+  }
+}

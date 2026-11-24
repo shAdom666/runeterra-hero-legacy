@@ -1,0 +1,15 @@
+{
+  "name": "runeterra:thresh_belfry",
+  "fallback": "minecraft:empty",
+  "elements": [
+    {
+      "weight": 1,
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "runeterra:expanded/thresh_belfry",
+        "processors": "minecraft:empty",
+        "projection": "rigid"
+      }
+    }
+  ]
+}

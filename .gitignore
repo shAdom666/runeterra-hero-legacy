@@ -1,0 +1,12 @@
+.gradle/
+build/
+run/
+runs/
+logs/
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.iml
+.DS_Store
+!src/main/resources/**/*.obj

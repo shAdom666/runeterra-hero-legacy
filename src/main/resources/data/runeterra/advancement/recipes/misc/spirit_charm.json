@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "found_charm": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": "runeterra:spirit_charm"}]}
+    },
+    "found_paper": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": "minecraft:paper"}]}
+    }
+  },
+  "requirements": [["found_charm", "found_paper"]],
+  "rewards": {"recipes": ["runeterra:spirit_charm"]}
+}

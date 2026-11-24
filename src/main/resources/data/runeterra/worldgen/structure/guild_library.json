@@ -1,0 +1,162 @@
+{
+  "type": "runeterra:mentor_estate",
+  "layout": "runeterra:precincts/guild_library",
+  "sections": [
+    {
+      "x": -37,
+      "z": -35,
+      "width": 13,
+      "depth": 11
+    },
+    {
+      "x": -24,
+      "z": -35,
+      "width": 16,
+      "depth": 11
+    },
+    {
+      "x": -8,
+      "z": -36,
+      "width": 16,
+      "depth": 12
+    },
+    {
+      "x": 8,
+      "z": -35,
+      "width": 16,
+      "depth": 11
+    },
+    {
+      "x": 24,
+      "z": -35,
+      "width": 14,
+      "depth": 11
+    },
+    {
+      "x": -37,
+      "z": -24,
+      "width": 13,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": -24,
+      "width": 14,
+      "depth": 16
+    },
+    {
+      "x": -37,
+      "z": -8,
+      "width": 13,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": -8,
+      "width": 14,
+      "depth": 16
+    },
+    {
+      "x": -37,
+      "z": 8,
+      "width": 13,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": 8,
+      "width": 14,
+      "depth": 16
+    },
+    {
+      "x": -37,
+      "z": 24,
+      "width": 13,
+      "depth": 12
+    },
+    {
+      "x": -24,
+      "z": 24,
+      "width": 16,
+      "depth": 12
+    },
+    {
+      "x": -8,
+      "z": 24,
+      "width": 16,
+      "depth": 12
+    },
+    {
+      "x": 8,
+      "z": 24,
+      "width": 16,
+      "depth": 12
+    },
+    {
+      "x": 24,
+      "z": 24,
+      "width": 14,
+      "depth": 12
+    }
+  ],
+  "biomes": "#runeterra:landmark/roads",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "section_height": 56,
+  "project_center": true
+}

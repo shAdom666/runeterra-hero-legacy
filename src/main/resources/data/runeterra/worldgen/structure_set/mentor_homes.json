@@ -1,0 +1,66 @@
+{
+  "structures": [
+    {
+      "structure": "runeterra:ahri_shrine",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:lux_observatory",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:ashe_lodge",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:garen_keep",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:yasuo_dojo",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:leona_bastion",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:diana_cloister",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:nami_sanctuary",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:sona_pavilion",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:vi_workshop",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:ornn_forge",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:zyra_conservatory",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:thresh_belfry",
+      "weight": 1
+    },
+    {
+      "structure": "runeterra:ezreal_camp",
+      "weight": 1
+    }
+  ],
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 26,
+    "separation": 17,
+    "salt": 52627117
+  }
+}

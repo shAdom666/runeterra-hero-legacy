@@ -1,0 +1,162 @@
+{
+  "type": "runeterra:mentor_estate",
+  "layout": "runeterra:precincts/caravan_market",
+  "sections": [
+    {
+      "x": -39,
+      "z": -36,
+      "width": 15,
+      "depth": 12
+    },
+    {
+      "x": -24,
+      "z": -36,
+      "width": 16,
+      "depth": 12
+    },
+    {
+      "x": -8,
+      "z": -37,
+      "width": 16,
+      "depth": 13
+    },
+    {
+      "x": 8,
+      "z": -36,
+      "width": 16,
+      "depth": 12
+    },
+    {
+      "x": 24,
+      "z": -36,
+      "width": 16,
+      "depth": 12
+    },
+    {
+      "x": -39,
+      "z": -24,
+      "width": 15,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -39,
+      "z": -8,
+      "width": 15,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -39,
+      "z": 8,
+      "width": 15,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -39,
+      "z": 24,
+      "width": 15,
+      "depth": 13
+    },
+    {
+      "x": -24,
+      "z": 24,
+      "width": 16,
+      "depth": 13
+    },
+    {
+      "x": -8,
+      "z": 24,
+      "width": 16,
+      "depth": 13
+    },
+    {
+      "x": 8,
+      "z": 24,
+      "width": 16,
+      "depth": 13
+    },
+    {
+      "x": 24,
+      "z": 24,
+      "width": 16,
+      "depth": 13
+    }
+  ],
+  "biomes": "#runeterra:landmark/roads",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "section_height": 56,
+  "project_center": true
+}

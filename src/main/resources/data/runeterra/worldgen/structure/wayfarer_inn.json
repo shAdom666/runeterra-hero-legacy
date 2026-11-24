@@ -1,0 +1,162 @@
+{
+  "type": "runeterra:mentor_estate",
+  "layout": "runeterra:precincts/wayfarer_inn",
+  "sections": [
+    {
+      "x": -33,
+      "z": -29,
+      "width": 9,
+      "depth": 5
+    },
+    {
+      "x": -24,
+      "z": -33,
+      "width": 16,
+      "depth": 9
+    },
+    {
+      "x": -8,
+      "z": -34,
+      "width": 16,
+      "depth": 10
+    },
+    {
+      "x": 8,
+      "z": -33,
+      "width": 16,
+      "depth": 9
+    },
+    {
+      "x": 24,
+      "z": -33,
+      "width": 10,
+      "depth": 9
+    },
+    {
+      "x": -35,
+      "z": -24,
+      "width": 11,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": -24,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": -24,
+      "width": 12,
+      "depth": 16
+    },
+    {
+      "x": -35,
+      "z": -8,
+      "width": 11,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": -8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": -8,
+      "width": 12,
+      "depth": 16
+    },
+    {
+      "x": -35,
+      "z": 8,
+      "width": 11,
+      "depth": 16
+    },
+    {
+      "x": -24,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": -8,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 8,
+      "z": 8,
+      "width": 16,
+      "depth": 16
+    },
+    {
+      "x": 24,
+      "z": 8,
+      "width": 12,
+      "depth": 16
+    },
+    {
+      "x": -34,
+      "z": 24,
+      "width": 10,
+      "depth": 10
+    },
+    {
+      "x": -24,
+      "z": 24,
+      "width": 16,
+      "depth": 10
+    },
+    {
+      "x": -8,
+      "z": 24,
+      "width": 16,
+      "depth": 10
+    },
+    {
+      "x": 8,
+      "z": 24,
+      "width": 16,
+      "depth": 10
+    },
+    {
+      "x": 24,
+      "z": 24,
+      "width": 11,
+      "depth": 10
+    }
+  ],
+  "biomes": "#runeterra:landmark/roads",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "beard_thin",
+  "section_height": 56,
+  "project_center": true
+}

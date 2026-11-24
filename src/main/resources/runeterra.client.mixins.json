@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "minVersion": "0.8",
+  "package": "local.runeterra.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["XaeroSupportTextMixin"]
+}

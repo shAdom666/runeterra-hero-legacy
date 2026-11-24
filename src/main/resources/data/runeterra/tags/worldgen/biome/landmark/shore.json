@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "minecraft:beach",
+    "minecraft:stony_shore",
+    "minecraft:snowy_beach",
+    "minecraft:river",
+    "minecraft:frozen_river",
+    "minecraft:meadow"
+  ]
+}
