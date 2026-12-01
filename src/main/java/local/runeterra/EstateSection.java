@@ -40,6 +40,8 @@ final class EstateSection extends SinglePoolElement {
         this.depth = depth;
     }
 
+    String templatePath() { return location.getPath(); }
+
     @Override
     public Vec3i getSize(StructureTemplateManager templates, Rotation rotation) {
         return rotation == Rotation.CLOCKWISE_90 || rotation == Rotation.COUNTERCLOCKWISE_90

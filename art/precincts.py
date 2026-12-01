@@ -69,8 +69,14 @@ def roof(s,p,hero,x,z,rx,rz,y):
             s.block(x+dx,y+5,z,p.light)
 
 
-def great_hall(s,p,hero):
-    m.hall(s,p,hero)
+def great_hall(s,p,hero,principal=None):
+    if principal is None:
+        m.hall(s,p,hero)
+    else:
+        d=m.HALLS[hero]
+        m.terrace(s,p,d)
+        s.blocks.update(principal.blocks)
+        m.gallery(s,p,d)
     d=m.HALLS[hero];q=QUARTERS[hero]
     # A colonnade wraps around the rear. The two halls join the original front
     # terrace at floor level and contain working rooms behind the open portico.

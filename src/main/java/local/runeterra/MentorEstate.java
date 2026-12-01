@@ -39,12 +39,14 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.LiquidSetting
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorList;
 
 final class MentorEstate extends Structure {
-    private record Section(int x, int z, int width, int depth) {
+    private record Section(int x, int z, int width, int depth, boolean adventure, boolean gallery) {
         static final Codec<Section> CODEC = RecordCodecBuilder.create(i -> i.group(
                 Codec.intRange(-136,135).fieldOf("x").forGetter(Section::x),
                 Codec.intRange(-136,135).fieldOf("z").forGetter(Section::z),
                 Codec.intRange(1,16).fieldOf("width").forGetter(Section::width),
-                Codec.intRange(1,16).fieldOf("depth").forGetter(Section::depth)
+                Codec.intRange(1,16).fieldOf("depth").forGetter(Section::depth),
+                Codec.BOOL.optionalFieldOf("adventure", false).forGetter(Section::adventure),
+                Codec.BOOL.optionalFieldOf("gallery", false).forGetter(Section::gallery)
         ).apply(i, Section::new));
     }
 
@@ -65,7 +67,10 @@ final class MentorEstate extends Structure {
             BlockPos.CODEC.listOf().optionalFieldOf("piers",List.of()).forGetter(estate -> estate.piers),
             Codec.intRange(48,128).optionalFieldOf("section_height",64).forGetter(estate -> estate.sectionHeight),
             Moorings.CODEC.listOf().optionalFieldOf("previous_moorings",List.of()).forGetter(estate -> estate.previousMoorings),
-            Codec.BOOL.optionalFieldOf("project_center",false).forGetter(estate -> estate.projectCenter)
+            Codec.BOOL.optionalFieldOf("project_center",false).forGetter(estate -> estate.projectCenter),
+            Section.CODEC.listOf().optionalFieldOf("approach", List.of()).forGetter(estate -> estate.approach),
+            Section.CODEC.listOf().optionalFieldOf("main_hall", List.of()).forGetter(estate -> estate.mainHall),
+            Codec.BOOL.optionalFieldOf("monumental", false).forGetter(estate -> estate.monumental)
     ).apply(i, MentorEstate::new));
 
     private static final int LEGACY_TILE = 25, LEGACY_ROWS = 4, LEGACY_HEIGHT = 48;
@@ -74,8 +79,8 @@ final class MentorEstate extends Structure {
             Holder.direct(new StructureProcessorList(List.of(EstateClearance.INSTANCE)));
     private static final ThreadLocal<Elevations> LAST_CANDIDATE = new ThreadLocal<>();
     private final ResourceLocation layout;
-    private final boolean waterfront, projectCenter;
-    private final List<Section> sections;
+    private final boolean waterfront, projectCenter, monumental;
+    private final List<Section> sections, approach, mainHall;
     private final List<BlockPos> survey, piers;
     private final int sectionHeight;
     private final List<Moorings> previousMoorings, waterfrontLayouts;
@@ -84,12 +89,16 @@ final class MentorEstate extends Structure {
 
     private MentorEstate(StructureSettings settings, ResourceLocation layout, boolean waterfront,
                          List<Section> sections, List<BlockPos> survey, List<BlockPos> piers,
-                         int sectionHeight, List<Moorings> previousMoorings, boolean projectCenter) {
+                         int sectionHeight, List<Moorings> previousMoorings, boolean projectCenter, List<Section> approach,
+                         List<Section> mainHall, boolean monumental) {
         super(settings);
         this.layout = layout;
         this.waterfront = waterfront;
         this.projectCenter = projectCenter;
         this.sections = List.copyOf(sections);
+        this.approach = List.copyOf(approach);
+        this.mainHall = List.copyOf(mainHall);
+        this.monumental = monumental;
         this.survey = List.copyOf(survey);
         this.piers = List.copyOf(piers);
         this.sectionHeight = sectionHeight;
@@ -104,14 +113,26 @@ final class MentorEstate extends Structure {
         if (sections.isEmpty()) {
             var legacy = new ArrayList<Section>();
             for (int z = 0; z < LEGACY_ROWS; z++) for (int x = 0; x < LEGACY_ROWS; x++) {
-                legacy.add(new Section(x * LEGACY_TILE - 50, z * LEGACY_TILE - 50, LEGACY_TILE, LEGACY_TILE));
+                legacy.add(new Section(x * LEGACY_TILE - 50, z * LEGACY_TILE - 50, LEGACY_TILE, LEGACY_TILE, false, false));
                 parts.add(element(layout, x, z));
             }
             this.footprints = List.copyOf(legacy);
         } else {
-            this.footprints = this.sections;
+            var combined = new ArrayList<>(sections);
+            combined.addAll(approach);
+            combined.addAll(mainHall);
+            this.footprints = List.copyOf(combined);
             for (var section : sections) {
-                var location = layout.withSuffix("/" + section.x + "_" + section.z);
+                var location = layout.withSuffix("/" + section.x + "_" + section.z + (section.adventure ? "_adventure" : ""));
+                parts.add(new EstateSection(location, section.width, sectionHeight, section.depth));
+            }
+            for (var section : approach) {
+                var location = layout.withSuffix("/approach/" + section.x + "_" + section.z);
+                parts.add(new EstateSection(location, section.width, sectionHeight, section.depth));
+            }
+            for (var section : mainHall) {
+                String directory = section.gallery ? "/galleries/" : monumental ? "/megastructures/" : "/halls/";
+                var location = layout.withSuffix(directory + section.x + "_" + section.z);
                 parts.add(new EstateSection(location, section.width, sectionHeight, section.depth));
             }
         }
@@ -253,8 +274,16 @@ final class MentorEstate extends Structure {
                 placePier(level,chunkBounds,first.getPosition().offset(new BlockPos(x,WALKING_LEVEL-3,z).rotate(rotation)));
         } else {
             // Saved pool pieces retain their original template dimensions across mod upgrades.
+            int terrainPieces = pieces.pieces().size();
+            // Saved starts retain the exact approach pieces from their own version.
+            while (terrainPieces > 0 && pieces.pieces().get(terrainPieces - 1) instanceof PoolElementStructurePiece piece
+                    && piece.getElement() instanceof EstateSection section && (section.templatePath().contains("/approach/")
+                    || section.templatePath().contains("/halls/") || section.templatePath().contains("/megastructures/")
+                    || section.templatePath().contains("/galleries/"))) {
+                terrainPieces--;
+            }
             for (var moorings : waterfrontLayouts) {
-                if (moorings.count!=pieces.pieces().size() || moorings.height!=first.getBoundingBox().getYSpan()) continue;
+                if (moorings.count!=terrainPieces || moorings.height!=first.getBoundingBox().getYSpan()) continue;
                 var anchor=first.getPosition().subtract(moorings.first.rotate(rotation));
                 for (var pier:moorings.piers) placePier(level,chunkBounds,anchor.offset(pier.above(FOOTING).rotate(rotation)));
                 return;

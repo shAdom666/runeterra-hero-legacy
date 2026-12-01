@@ -393,6 +393,17 @@ def generate():
             if hero: texts["landmark.runeterra."+hero]=("驻地 · "+zh+"　"+BIOMES[climate][0]) if lang=="zh_cn" else "Home · "+en
         resource(path,texts)
 
+    from adventure_routes import generate as generate_adventures
+    generate_adventures()
+    from approaches import generate as generate_approaches
+    generate_approaches()
+    from grand_halls import generate as generate_halls
+    generate_halls()
+    from megastructures import export as generate_megastructures
+    generate_megastructures()
+    from mentor_galleries import generate as generate_galleries
+    generate_galleries()
+
 
 if __name__=="__main__":
     generate()

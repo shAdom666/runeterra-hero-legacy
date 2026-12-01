@@ -1,4 +1,12 @@
 {
+  "block.runeterra.trail_station": "传承印台",
+  "item.runeterra.mentor_compass": "导师罗盘",
+  "item.runeterra.mentor_compass.hint": "使用可定位驻地；潜行使用可查看导师索引。",
+  "item.runeterra.mentor_compass.guide": "导师驻地索引",
+  "item.runeterra.mentor_compass.entry": "%1$s　%2$s",
+  "item.runeterra.mentor_compass.dimension": "导师罗盘只能在主世界定位。",
+  "item.runeterra.mentor_compass.found": "附近的%1$s：X %2$s，Z %3$s。",
+  "item.runeterra.mentor_compass.missing": "附近未找到导师驻地。试着走远一些，再使用罗盘。",
   "entity.runeterra.ahri": "九尾妖狐 · 阿狸",
   "entity.runeterra.lux": "光辉女郎 · 拉克丝",
   "entity.runeterra.ashe": "寒冰射手 · 艾希",

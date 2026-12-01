@@ -1,0 +1,1276 @@
+[
+  {
+    "hero": "ahri",
+    "structure": "ahri_shrine",
+    "title": "茶烟里的归途",
+    "pair": "记忆之光",
+    "ending": "狐祠送来的梦图，与天球仪缺失的星位重合。迷路的旅人重新看见了北辰。",
+    "footprint": [
+      267,
+      267
+    ],
+    "stops": [
+      {
+        "tile": "precincts/ahri_shrine/40_-56_adventure",
+        "x": 9,
+        "y": 9,
+        "z": 9,
+        "east": 49,
+        "south": -47,
+        "installation_columns": 5,
+        "name": "临池茶亭",
+        "action": "paper",
+        "story": "从茶亭取回写散的梦",
+        "field": {
+          "tile": "precincts/ahri_shrine/56_-72_adventure",
+          "x": 3,
+          "y": 9,
+          "z": 3,
+          "east": 59,
+          "south": -69,
+          "name": "溪灯茶席",
+          "clue": "桐灯下压着一张空纸"
+        }
+      },
+      {
+        "tile": "precincts/ahri_shrine/88_-24_adventure",
+        "x": 9,
+        "y": 11,
+        "z": 8,
+        "east": 97,
+        "south": -16,
+        "installation_columns": 5,
+        "name": "樱溪曲桥",
+        "action": "empty",
+        "story": "在曲桥松手听水",
+        "field": {
+          "tile": "precincts/ahri_shrine/120_-24_adventure",
+          "x": 4,
+          "y": 11,
+          "z": 3,
+          "east": 124,
+          "south": -21,
+          "name": "听水石座",
+          "clue": "最轻的脚步才能听清流水"
+        }
+      },
+      {
+        "tile": "precincts/ahri_shrine/-88_24_adventure",
+        "x": 12,
+        "y": 11,
+        "z": 7,
+        "east": -76,
+        "south": 31,
+        "installation_columns": 5,
+        "name": "藏卷阁",
+        "action": "flower",
+        "story": "用花香辨认卷中的家乡",
+        "field": {
+          "tile": "precincts/ahri_shrine/-56_8_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 4,
+          "east": -53,
+          "south": 12,
+          "name": "狐火书案",
+          "clue": "卷中夹着故乡的花瓣"
+        }
+      },
+      {
+        "tile": "precincts/ahri_shrine/8_72_adventure",
+        "x": 8,
+        "y": 14,
+        "z": 8,
+        "east": 16,
+        "south": 80,
+        "installation_columns": 5,
+        "name": "月见大殿",
+        "action": "compass",
+        "story": "让魂火指回故人"
+      }
+    ]
+  },
+  {
+    "hero": "lux",
+    "structure": "lux_observatory",
+    "title": "消失的第七星",
+    "pair": "记忆之光",
+    "ending": "狐祠送来的梦图，与天球仪缺失的星位重合。迷路的旅人重新看见了北辰。",
+    "footprint": [
+      266,
+      269
+    ],
+    "stops": [
+      {
+        "tile": "precincts/lux_observatory/-88_-40_adventure",
+        "x": 14,
+        "y": 10,
+        "z": 13,
+        "east": -74,
+        "south": -27,
+        "installation_columns": 5,
+        "name": "星图库",
+        "action": "paper",
+        "story": "抄下星图缺口",
+        "field": {
+          "tile": "precincts/lux_observatory/-72_-56_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 3,
+          "east": -69,
+          "south": -53,
+          "name": "缺星抄本台",
+          "clue": "将缺星的位置抄在纸上"
+        }
+      },
+      {
+        "tile": "precincts/lux_observatory/-40_-104_adventure",
+        "x": 6,
+        "y": 15,
+        "z": 7,
+        "east": -34,
+        "south": -97,
+        "installation_columns": 3,
+        "name": "折光观测坡",
+        "action": "up",
+        "story": "仰望观测坡上方的星轨",
+        "field": {
+          "tile": "precincts/lux_observatory/-40_-133_adventure",
+          "x": 4,
+          "y": 14,
+          "z": 9,
+          "east": -36,
+          "south": -124,
+          "name": "子午观测站",
+          "clue": "白昼才看得清仪器的影线"
+        }
+      },
+      {
+        "tile": "precincts/lux_observatory/72_40_adventure",
+        "x": 12,
+        "y": 12,
+        "z": 15,
+        "east": 84,
+        "south": 55,
+        "installation_columns": 5,
+        "name": "测光庭",
+        "action": "glass",
+        "story": "以玻璃重合两束光",
+        "field": {
+          "tile": "precincts/lux_observatory/56_72_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 3,
+          "east": 59,
+          "south": 75,
+          "name": "棱光实验坪",
+          "clue": "透明的玻璃能让两束光重合"
+        }
+      },
+      {
+        "tile": "precincts/lux_observatory/40_-88_adventure",
+        "x": 1,
+        "y": 17,
+        "z": 12,
+        "east": 41,
+        "south": -76,
+        "installation_columns": 3,
+        "name": "天球仪广场",
+        "action": "compass",
+        "story": "在天球仪上归正北辰"
+      }
+    ]
+  },
+  {
+    "hero": "ashe",
+    "structure": "ashe_lodge",
+    "title": "雪线上的失踪者",
+    "pair": "守望盟誓",
+    "ending": "林线的三盏烽灯照亮了双堡侧门。猎手与卫兵换下同一本值夜簿。",
+    "footprint": [
+      269,
+      267
+    ],
+    "stops": [
+      {
+        "tile": "precincts/ashe_lodge/-88_-56_adventure",
+        "x": 11,
+        "y": 13,
+        "z": 6,
+        "east": -77,
+        "south": -50,
+        "installation_columns": 3,
+        "name": "长弓靶场",
+        "action": "stick",
+        "story": "量出断箭的长度",
+        "field": {
+          "tile": "precincts/ashe_lodge/-72_-72_adventure",
+          "x": 3,
+          "y": 13,
+          "z": 3,
+          "east": -69,
+          "south": -69,
+          "name": "折箭窖",
+          "clue": "先用木棍测量断箭"
+        }
+      },
+      {
+        "tile": "precincts/ashe_lodge/8_56_adventure",
+        "x": 15,
+        "y": 10,
+        "z": 3,
+        "east": 23,
+        "south": 59,
+        "installation_columns": 3,
+        "name": "游猎营房",
+        "action": "leather",
+        "story": "凭皮革辨认行囊",
+        "field": {
+          "tile": "precincts/ashe_lodge/8_24_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 12,
+          "east": 11,
+          "south": 36,
+          "name": "归猎皮棚",
+          "clue": "猎袋留下皮革的缝线"
+        }
+      },
+      {
+        "tile": "precincts/ashe_lodge/-24_-104_adventure",
+        "x": 6,
+        "y": 18,
+        "z": 7,
+        "east": -18,
+        "south": -97,
+        "installation_columns": 1,
+        "name": "林线哨塔",
+        "action": "up",
+        "story": "登上林线辨认烽烟",
+        "field": {
+          "tile": "precincts/ashe_lodge/-24_-72_adventure",
+          "x": 4,
+          "y": 17,
+          "z": 3,
+          "east": -20,
+          "south": -69,
+          "name": "远火望台",
+          "clue": "趁白昼从林线上辨认烽标"
+        }
+      },
+      {
+        "tile": "precincts/ashe_lodge/72_-24_adventure",
+        "x": 3,
+        "y": 16,
+        "z": 5,
+        "east": 75,
+        "south": -19,
+        "installation_columns": 1,
+        "name": "霜梁议事厅",
+        "action": "compass",
+        "story": "将安全猎径带回议事厅"
+      }
+    ]
+  },
+  {
+    "hero": "garen",
+    "structure": "garen_keep",
+    "title": "双堡换防令",
+    "pair": "守望盟誓",
+    "ending": "林线的三盏烽灯照亮了双堡侧门。猎手与卫兵换下同一本值夜簿。",
+    "footprint": [
+      268,
+      267
+    ],
+    "stops": [
+      {
+        "tile": "precincts/garen_keep/56_8_adventure",
+        "x": 7,
+        "y": 11,
+        "z": 2,
+        "east": 63,
+        "south": 10,
+        "installation_columns": 8,
+        "name": "军械库",
+        "action": "iron_ingot",
+        "story": "查验军械的炉印",
+        "field": {
+          "tile": "precincts/garen_keep/56_24_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 3,
+          "east": 59,
+          "south": 27,
+          "name": "试甲矮墙",
+          "clue": "铁锭能比对武库炉印"
+        }
+      },
+      {
+        "tile": "precincts/garen_keep/-88_8_adventure",
+        "x": 10,
+        "y": 10,
+        "z": 1,
+        "east": -78,
+        "south": 9,
+        "installation_columns": 8,
+        "name": "先锋兵营",
+        "action": "paper",
+        "story": "登记缺岗的卫兵",
+        "field": {
+          "tile": "precincts/garen_keep/-72_-24_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 6,
+          "east": -69,
+          "south": -18,
+          "name": "军邮值房",
+          "clue": "用纸记下缺席哨兵"
+        }
+      },
+      {
+        "tile": "precincts/garen_keep/88_56_adventure",
+        "x": 9,
+        "y": 12,
+        "z": 11,
+        "east": 97,
+        "south": 67,
+        "installation_columns": 8,
+        "name": "山隘双堡",
+        "action": "empty",
+        "story": "在隘门交接暗号",
+        "field": {
+          "tile": "precincts/garen_keep/104_88_adventure",
+          "x": 3,
+          "y": 12,
+          "z": 9,
+          "east": 107,
+          "south": 97,
+          "name": "交接岗",
+          "clue": "交接口令须空手示信"
+        }
+      },
+      {
+        "tile": "precincts/garen_keep/-24_72_adventure",
+        "x": 5,
+        "y": 15,
+        "z": 12,
+        "east": -19,
+        "south": 84,
+        "installation_columns": 8,
+        "name": "军议主堡",
+        "action": "compass",
+        "story": "向主堡呈交巡防路线"
+      }
+    ]
+  },
+  {
+    "hero": "yasuo",
+    "structure": "yasuo_dojo",
+    "title": "无声的风谱",
+    "pair": "风中余音",
+    "ending": "风穿竹筒，恰好填上乐谱里的休止。道场和剧场第一次隔谷合奏。",
+    "footprint": [
+      270,
+      264
+    ],
+    "stops": [
+      {
+        "tile": "precincts/yasuo_dojo/104_-8_adventure",
+        "x": 1,
+        "y": 13,
+        "z": 15,
+        "east": 105,
+        "south": 7,
+        "installation_columns": 6,
+        "name": "风竹渡",
+        "action": "up",
+        "story": "抬头寻竹梢的风向",
+        "field": {
+          "tile": "precincts/yasuo_dojo/120_8_adventure",
+          "x": 3,
+          "y": 13,
+          "z": 3,
+          "east": 123,
+          "south": 11,
+          "name": "听竹风口",
+          "clue": "白昼可追踪竹梢的摇动"
+        }
+      },
+      {
+        "tile": "precincts/yasuo_dojo/24_-88_adventure",
+        "x": 3,
+        "y": 10,
+        "z": 14,
+        "east": 27,
+        "south": -74,
+        "installation_columns": 6,
+        "name": "听雨茶屋",
+        "action": "empty",
+        "story": "放下兵刃听雨",
+        "field": {
+          "tile": "precincts/yasuo_dojo/-8_-88_adventure",
+          "x": 12,
+          "y": 10,
+          "z": 5,
+          "east": 4,
+          "south": -83,
+          "name": "檐雨坐席",
+          "clue": "空手静坐才能听见细雨"
+        }
+      },
+      {
+        "tile": "precincts/yasuo_dojo/-72_40_adventure",
+        "x": 4,
+        "y": 12,
+        "z": 10,
+        "east": -68,
+        "south": 50,
+        "installation_columns": 6,
+        "name": "竹影剑庭",
+        "action": "stick",
+        "story": "以木代剑重演风势",
+        "field": {
+          "tile": "precincts/yasuo_dojo/-88_72_adventure",
+          "x": 3,
+          "y": 12,
+          "z": 3,
+          "east": -85,
+          "south": 75,
+          "name": "木剑练步场",
+          "clue": "从木棍而不是刀锋开始"
+        }
+      },
+      {
+        "tile": "precincts/yasuo_dojo/40_56_adventure",
+        "x": 12,
+        "y": 17,
+        "z": 15,
+        "east": 52,
+        "south": 71,
+        "installation_columns": 2,
+        "name": "御风演武堂",
+        "action": "compass",
+        "story": "把三阵风引入演武堂"
+      }
+    ]
+  },
+  {
+    "hero": "leona",
+    "structure": "leona_bastion",
+    "title": "无影之日",
+    "pair": "日月同辉",
+    "ending": "把日晷和月镜的读数相叠，祭司在同一座山上标出了晨昏两条路。",
+    "footprint": [
+      269,
+      268
+    ],
+    "stops": [
+      {
+        "tile": "precincts/leona_bastion/8_88_adventure",
+        "x": 9,
+        "y": 10,
+        "z": 9,
+        "east": 17,
+        "south": 97,
+        "installation_columns": 7,
+        "name": "日影阶庭",
+        "action": "torch",
+        "story": "点出残影的位置",
+        "field": {
+          "tile": "precincts/leona_bastion/-8_72_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 3,
+          "east": -5,
+          "south": 75,
+          "name": "晨焰座",
+          "clue": "火把补齐阴影边缘"
+        }
+      },
+      {
+        "tile": "precincts/leona_bastion/40_40_adventure",
+        "x": 6,
+        "y": 13,
+        "z": 11,
+        "east": 46,
+        "south": 51,
+        "installation_columns": 7,
+        "name": "日晷长廊",
+        "action": "down",
+        "story": "俯看日晷的刻度",
+        "field": {
+          "tile": "precincts/leona_bastion/40_72_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 7,
+          "east": 43,
+          "south": 79,
+          "name": "日影标尺",
+          "clue": "俯视刻度，不要直视太阳"
+        }
+      },
+      {
+        "tile": "precincts/leona_bastion/-72_-56_adventure",
+        "x": 1,
+        "y": 13,
+        "z": 4,
+        "east": -71,
+        "south": -52,
+        "installation_columns": 7,
+        "name": "烈阳武库",
+        "action": "iron_ingot",
+        "story": "以铁面校验反光",
+        "field": {
+          "tile": "precincts/leona_bastion/-104_-40_adventure",
+          "x": 3,
+          "y": 13,
+          "z": 4,
+          "east": -101,
+          "south": -36,
+          "name": "镜盾架",
+          "clue": "铁锭的亮面可以反光"
+        }
+      },
+      {
+        "tile": "precincts/leona_bastion/8_-88_adventure",
+        "x": 2,
+        "y": 19,
+        "z": 12,
+        "east": 10,
+        "south": -76,
+        "installation_columns": 3,
+        "name": "旭日大祭坛",
+        "action": "compass",
+        "story": "为大祭坛恢复晨线"
+      }
+    ]
+  },
+  {
+    "hero": "diana",
+    "structure": "diana_cloister",
+    "title": "两弯残月",
+    "pair": "日月同辉",
+    "ending": "把日晷和月镜的读数相叠，祭司在同一座山上标出了晨昏两条路。",
+    "footprint": [
+      267,
+      269
+    ],
+    "stops": [
+      {
+        "tile": "precincts/diana_cloister/72_-56_adventure",
+        "x": 1,
+        "y": 13,
+        "z": 4,
+        "east": 73,
+        "south": -52,
+        "installation_columns": 6,
+        "name": "静水回廊",
+        "action": "down",
+        "story": "俯视回廊池下的月痕",
+        "field": {
+          "tile": "precincts/diana_cloister/88_-56_adventure",
+          "x": 3,
+          "y": 13,
+          "z": 3,
+          "east": 91,
+          "south": -53,
+          "name": "映月石沿",
+          "clue": "俯视映月处寻找缺口"
+        }
+      },
+      {
+        "tile": "precincts/diana_cloister/-40_-72_adventure",
+        "x": 10,
+        "y": 12,
+        "z": 1,
+        "east": -30,
+        "south": -71,
+        "installation_columns": 6,
+        "name": "月相经阁",
+        "action": "paper",
+        "story": "誊录失落的月相",
+        "field": {
+          "tile": "precincts/diana_cloister/-24_-56_adventure",
+          "x": 3,
+          "y": 12,
+          "z": 3,
+          "east": -21,
+          "south": -53,
+          "name": "残页廊",
+          "clue": "用纸抄下月相"
+        }
+      },
+      {
+        "tile": "precincts/diana_cloister/24_88_adventure",
+        "x": 0,
+        "y": 11,
+        "z": 4,
+        "east": 24,
+        "south": 92,
+        "installation_columns": 6,
+        "name": "弦月幽潭",
+        "action": "empty",
+        "story": "在幽潭让倒影合拢",
+        "field": {
+          "tile": "precincts/diana_cloister/-8_104_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 8,
+          "east": -5,
+          "south": 112,
+          "name": "静潭石凳",
+          "clue": "把手放空，让倒影归一"
+        }
+      },
+      {
+        "tile": "precincts/diana_cloister/72_8_adventure",
+        "x": 4,
+        "y": 15,
+        "z": 15,
+        "east": 76,
+        "south": 23,
+        "installation_columns": 6,
+        "name": "弯月镜庭",
+        "action": "compass",
+        "story": "在镜庭重绘弦月"
+      }
+    ]
+  },
+  {
+    "hero": "nami",
+    "structure": "nami_sanctuary",
+    "title": "逆潮航道",
+    "pair": "潮港复航",
+    "ending": "领航员递来潮表，吊装场松开最后一道制动。满载补给的船队赶上了涨潮。",
+    "footprint": [
+      266,
+      266
+    ],
+    "stops": [
+      {
+        "tile": "precincts/nami_sanctuary/-88_-72_adventure",
+        "x": 5,
+        "y": 10,
+        "z": 7,
+        "east": -83,
+        "south": -65,
+        "installation_columns": 5,
+        "name": "泊舟水榭",
+        "action": "oak_boat",
+        "story": "取样渔舟的吃水线",
+        "field": {
+          "tile": "precincts/nami_sanctuary/-72_-88_adventure",
+          "x": 11,
+          "y": 10,
+          "z": 12,
+          "east": -61,
+          "south": -76,
+          "name": "浮标泊位",
+          "clue": "橡木船是对照用的样舟"
+        }
+      },
+      {
+        "tile": "precincts/nami_sanctuary/56_56_adventure",
+        "x": 9,
+        "y": 10,
+        "z": 14,
+        "east": 65,
+        "south": 70,
+        "installation_columns": 5,
+        "name": "潮眼灯岬",
+        "action": "up",
+        "story": "抬头辨认灯岬信号",
+        "field": {
+          "tile": "precincts/nami_sanctuary/40_88_adventure",
+          "x": 5,
+          "y": 10,
+          "z": 12,
+          "east": 45,
+          "south": 100,
+          "name": "灯岬信号所",
+          "clue": "白天记录岸标的相对方位"
+        }
+      },
+      {
+        "tile": "precincts/nami_sanctuary/24_-72_adventure",
+        "x": 10,
+        "y": 10,
+        "z": 1,
+        "east": 34,
+        "south": -71,
+        "installation_columns": 5,
+        "name": "珊瑚浅湾",
+        "action": "kelp",
+        "story": "用海带判断暗流",
+        "field": {
+          "tile": "precincts/nami_sanctuary/8_-104_adventure",
+          "x": 11,
+          "y": 10,
+          "z": 3,
+          "east": 19,
+          "south": -101,
+          "name": "浅湾流速池",
+          "clue": "海带的弯向就是退潮的方向"
+        }
+      },
+      {
+        "tile": "precincts/nami_sanctuary/72_-24_adventure",
+        "x": 4,
+        "y": 11,
+        "z": 7,
+        "east": 76,
+        "south": -17,
+        "installation_columns": 5,
+        "name": "潮汐三重门",
+        "action": "compass",
+        "story": "把回航路线留在潮门"
+      }
+    ]
+  },
+  {
+    "hero": "sona",
+    "structure": "sona_pavilion",
+    "title": "失落的休止符",
+    "pair": "风中余音",
+    "ending": "风穿竹筒，恰好填上乐谱里的休止。道场和剧场第一次隔谷合奏。",
+    "footprint": [
+      265,
+      269
+    ],
+    "stops": [
+      {
+        "tile": "precincts/sona_pavilion/40_-88_adventure",
+        "x": 0,
+        "y": 10,
+        "z": 8,
+        "east": 40,
+        "south": -80,
+        "installation_columns": 8,
+        "name": "弦音茶庭",
+        "action": "empty",
+        "story": "静听茶庭的起拍",
+        "field": {
+          "tile": "precincts/sona_pavilion/8_-104_adventure",
+          "x": 3,
+          "y": 9,
+          "z": 12,
+          "east": 11,
+          "south": -92,
+          "name": "停拍茶座",
+          "clue": "第一拍留给空着的手"
+        }
+      },
+      {
+        "tile": "precincts/sona_pavilion/-56_104_adventure",
+        "x": 7,
+        "y": 11,
+        "z": 1,
+        "east": -49,
+        "south": 105,
+        "installation_columns": 8,
+        "name": "半月露天剧场",
+        "action": "feather",
+        "story": "以羽毛测露天回声",
+        "field": {
+          "tile": "precincts/sona_pavilion/-40_120_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 9,
+          "east": -37,
+          "south": 129,
+          "name": "羽音试场",
+          "clue": "羽毛会随着回声颤动"
+        }
+      },
+      {
+        "tile": "precincts/sona_pavilion/-72_8_adventure",
+        "x": 4,
+        "y": 10,
+        "z": 0,
+        "east": -68,
+        "south": 8,
+        "installation_columns": 8,
+        "name": "合奏排练厅",
+        "action": "stick",
+        "story": "用短杖为乐手起拍",
+        "field": {
+          "tile": "precincts/sona_pavilion/-56_-24_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 8,
+          "east": -53,
+          "south": -16,
+          "name": "起奏指挥台",
+          "clue": "举一根短木棍给出起拍"
+        }
+      },
+      {
+        "tile": "precincts/sona_pavilion/8_72_adventure",
+        "x": 15,
+        "y": 13,
+        "z": 4,
+        "east": 23,
+        "south": 76,
+        "installation_columns": 8,
+        "name": "露天音乐厅",
+        "action": "compass",
+        "story": "在音乐厅补上终止和弦"
+      }
+    ]
+  },
+  {
+    "hero": "vi",
+    "structure": "vi_workshop",
+    "title": "停摆的货运线",
+    "pair": "潮港复航",
+    "ending": "领航员递来潮表，吊装场松开最后一道制动。满载补给的船队赶上了涨潮。",
+    "footprint": [
+      269,
+      267
+    ],
+    "stops": [
+      {
+        "tile": "precincts/vi_workshop/24_56_adventure",
+        "x": 10,
+        "y": 10,
+        "z": 11,
+        "east": 34,
+        "south": 67,
+        "installation_columns": 6,
+        "name": "拳套维修间",
+        "action": "iron_ingot",
+        "story": "试配拳套的铆钉",
+        "field": {
+          "tile": "precincts/vi_workshop/8_72_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 3,
+          "east": 11,
+          "south": 75,
+          "name": "铆钉台",
+          "clue": "拿铁锭作硬度对照"
+        }
+      },
+      {
+        "tile": "precincts/vi_workshop/-24_-72_adventure",
+        "x": 6,
+        "y": 11,
+        "z": 4,
+        "east": -18,
+        "south": -68,
+        "installation_columns": 6,
+        "name": "重载吊装场",
+        "action": "down",
+        "story": "俯查吊索落点",
+        "field": {
+          "tile": "precincts/vi_workshop/-24_-104_adventure",
+          "x": 3,
+          "y": 12,
+          "z": 3,
+          "east": -21,
+          "south": -101,
+          "name": "吊钩检修坑",
+          "clue": "低头检查吊钩的落点"
+        }
+      },
+      {
+        "tile": "precincts/vi_workshop/24_-104_adventure",
+        "x": 2,
+        "y": 11,
+        "z": 7,
+        "east": 26,
+        "south": -97,
+        "installation_columns": 6,
+        "name": "转运货栈",
+        "action": "redstone",
+        "story": "接通货栈信号",
+        "field": {
+          "tile": "precincts/vi_workshop/8_-133_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 4,
+          "east": 11,
+          "south": -129,
+          "name": "红石信号栈",
+          "clue": "检修台缺的是红石信号"
+        }
+      },
+      {
+        "tile": "precincts/vi_workshop/72_-72_adventure",
+        "x": 4,
+        "y": 13,
+        "z": 10,
+        "east": 76,
+        "south": -62,
+        "installation_columns": 6,
+        "name": "皮城装配厂",
+        "action": "compass",
+        "story": "在装配厂交验整线"
+      }
+    ]
+  },
+  {
+    "hero": "ornn",
+    "structure": "ornn_forge",
+    "title": "山炉的三次回火",
+    "pair": "炉火新生",
+    "ending": "炭灰养活了花丘的新根，幼苗固定了山炉的坡地。两份四季工历合成一册。",
+    "footprint": [
+      268,
+      268
+    ],
+    "stops": [
+      {
+        "tile": "precincts/ornn_forge/-56_-8_adventure",
+        "x": 1,
+        "y": 15,
+        "z": 1,
+        "east": -55,
+        "south": -7,
+        "installation_columns": 3,
+        "name": "百砧工棚",
+        "action": "iron_ingot",
+        "story": "选出无裂纹的铁坯",
+        "field": {
+          "tile": "precincts/ornn_forge/-40_-8_adventure",
+          "x": 3,
+          "y": 15,
+          "z": 3,
+          "east": -37,
+          "south": -5,
+          "name": "试坯砧",
+          "clue": "铁坯的纹路能辨别裂痕"
+        }
+      },
+      {
+        "tile": "precincts/ornn_forge/-8_-88_adventure",
+        "x": 15,
+        "y": 18,
+        "z": 5,
+        "east": 7,
+        "south": -83,
+        "installation_columns": 3,
+        "name": "回火炉坪",
+        "action": "coal",
+        "story": "调好回火的炭温",
+        "field": {
+          "tile": "precincts/ornn_forge/24_-104_adventure",
+          "x": 3,
+          "y": 18,
+          "z": 3,
+          "east": 27,
+          "south": -101,
+          "name": "炭火候台",
+          "clue": "煤炭给出稳定的温度"
+        }
+      },
+      {
+        "tile": "precincts/ornn_forge/8_24_adventure",
+        "x": 14,
+        "y": 14,
+        "z": 13,
+        "east": 22,
+        "south": 37,
+        "installation_columns": 6,
+        "name": "长槽淬火院",
+        "action": "water_bucket",
+        "story": "带清水校对淬槽",
+        "field": {
+          "tile": "precincts/ornn_forge/40_8_adventure",
+          "x": 10,
+          "y": 14,
+          "z": 3,
+          "east": 50,
+          "south": 11,
+          "name": "冷锻水槽",
+          "clue": "用一桶清水校验淬槽"
+        }
+      },
+      {
+        "tile": "precincts/ornn_forge/40_-72_adventure",
+        "x": 2,
+        "y": 22,
+        "z": 9,
+        "east": 42,
+        "south": -63,
+        "installation_columns": 3,
+        "name": "山心熔炉",
+        "action": "compass",
+        "story": "把火候刻在山心熔炉"
+      }
+    ]
+  },
+  {
+    "hero": "zyra",
+    "structure": "zyra_conservatory",
+    "title": "会迁徙的花园",
+    "pair": "炉火新生",
+    "ending": "炭灰养活了花丘的新根，幼苗固定了山炉的坡地。两份四季工历合成一册。",
+    "footprint": [
+      268,
+      268
+    ],
+    "stops": [
+      {
+        "tile": "precincts/zyra_conservatory/-72_-40_adventure",
+        "x": 3,
+        "y": 9,
+        "z": 12,
+        "east": -69,
+        "south": -28,
+        "installation_columns": 9,
+        "name": "荆种苗圃",
+        "action": "wheat_seeds",
+        "story": "辨识沉睡的种子",
+        "field": {
+          "tile": "precincts/zyra_conservatory/-56_-24_adventure",
+          "x": 3,
+          "y": 9,
+          "z": 3,
+          "east": -53,
+          "south": -21,
+          "name": "休眠种床",
+          "clue": "小麦种子适合做发芽对照"
+        }
+      },
+      {
+        "tile": "precincts/zyra_conservatory/56_-40_adventure",
+        "x": 6,
+        "y": 11,
+        "z": 3,
+        "east": 62,
+        "south": -37,
+        "installation_columns": 9,
+        "name": "花种暖房",
+        "action": "glass",
+        "story": "用玻璃观察幼芽",
+        "field": {
+          "tile": "precincts/zyra_conservatory/72_-24_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 3,
+          "east": 75,
+          "south": -21,
+          "name": "育芽镜室",
+          "clue": "透明玻璃能观察幼芽"
+        }
+      },
+      {
+        "tile": "precincts/zyra_conservatory/-72_88_adventure",
+        "x": 3,
+        "y": 11,
+        "z": 15,
+        "east": -69,
+        "south": 103,
+        "installation_columns": 9,
+        "name": "棘冠花丘",
+        "action": "down",
+        "story": "俯看花丘的根脉",
+        "field": {
+          "tile": "precincts/zyra_conservatory/-56_120_adventure",
+          "x": 8,
+          "y": 11,
+          "z": 9,
+          "east": -48,
+          "south": 129,
+          "name": "盘根观察坪",
+          "clue": "俯视地面可认出根脉"
+        }
+      },
+      {
+        "tile": "precincts/zyra_conservatory/-8_72_adventure",
+        "x": 14,
+        "y": 13,
+        "z": 12,
+        "east": 6,
+        "south": 84,
+        "installation_columns": 9,
+        "name": "穹顶大温室",
+        "action": "compass",
+        "story": "将四季种谱送进温室"
+      }
+    ]
+  },
+  {
+    "hero": "thresh",
+    "structure": "thresh_belfry",
+    "title": "最后一盏归灯",
+    "pair": "遗迹归魂",
+    "ending": "石门背面的刻痕补齐了守夜人的名册。最后一声钟响，渡船终于离岸。",
+    "footprint": [
+      266,
+      264
+    ],
+    "stops": [
+      {
+        "tile": "precincts/thresh_belfry/56_72_adventure",
+        "x": 8,
+        "y": 12,
+        "z": 1,
+        "east": 64,
+        "south": 73,
+        "installation_columns": 5,
+        "name": "残钟渡口",
+        "action": "lantern",
+        "story": "在渡口举灯唤醒沉钟",
+        "field": {
+          "tile": "precincts/thresh_belfry/56_40_adventure",
+          "x": 4,
+          "y": 12,
+          "z": 5,
+          "east": 60,
+          "south": 45,
+          "name": "守渡灯座",
+          "clue": "普通灯笼也能给归魂指路"
+        }
+      },
+      {
+        "tile": "precincts/thresh_belfry/24_-88_adventure",
+        "x": 0,
+        "y": 11,
+        "z": 14,
+        "east": 24,
+        "south": -74,
+        "installation_columns": 5,
+        "name": "幽灯档案室",
+        "action": "paper",
+        "story": "翻查档案中无名的一页",
+        "field": {
+          "tile": "precincts/thresh_belfry/-8_-88_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 3,
+          "east": -5,
+          "south": -85,
+          "name": "无名信台",
+          "clue": "需要一张纸抄录空白页"
+        }
+      },
+      {
+        "tile": "precincts/thresh_belfry/-88_56_adventure",
+        "x": 6,
+        "y": 10,
+        "z": 14,
+        "east": -82,
+        "south": 70,
+        "installation_columns": 5,
+        "name": "引魂回廊",
+        "action": "empty",
+        "story": "在回廊松开无形锁链",
+        "field": {
+          "tile": "precincts/thresh_belfry/-120_72_adventure",
+          "x": 3,
+          "y": 10,
+          "z": 6,
+          "east": -117,
+          "south": 78,
+          "name": "解链回环",
+          "clue": "空手才能解开最后的锁链"
+        }
+      },
+      {
+        "tile": "precincts/thresh_belfry/72_8_adventure",
+        "x": 12,
+        "y": 16,
+        "z": 5,
+        "east": 84,
+        "south": 13,
+        "installation_columns": 3,
+        "name": "守夜大钟楼",
+        "action": "compass",
+        "story": "到钟楼记下归人的姓名"
+      }
+    ]
+  },
+  {
+    "hero": "ezreal",
+    "structure": "ezreal_camp",
+    "title": "门后没有宝藏",
+    "pair": "遗迹归魂",
+    "ending": "石门背面的刻痕补齐了守夜人的名册。最后一声钟响，渡船终于离岸。",
+    "footprint": [
+      268,
+      267
+    ],
+    "stops": [
+      {
+        "tile": "precincts/ezreal_camp/40_40_adventure",
+        "x": 6,
+        "y": 10,
+        "z": 1,
+        "east": 46,
+        "south": 41,
+        "installation_columns": 5,
+        "name": "测绘营帐",
+        "action": "paper",
+        "story": "校对旧营的坐标",
+        "field": {
+          "tile": "precincts/ezreal_camp/40_56_adventure",
+          "x": 7,
+          "y": 10,
+          "z": 12,
+          "east": 47,
+          "south": 68,
+          "name": "旧营坐标桌",
+          "clue": "把营地的坐标写在纸上"
+        }
+      },
+      {
+        "tile": "precincts/ezreal_camp/-8_-104_adventure",
+        "x": 1,
+        "y": 12,
+        "z": 7,
+        "east": -7,
+        "south": -97,
+        "installation_columns": 5,
+        "name": "断柱探方",
+        "action": "up",
+        "story": "抬头辨识断柱的朝向",
+        "field": {
+          "tile": "precincts/ezreal_camp/8_-120_adventure",
+          "x": 3,
+          "y": 9,
+          "z": 9,
+          "east": 11,
+          "south": -111,
+          "name": "断柱观象台",
+          "clue": "白天看柱影可以校准方位"
+        }
+      },
+      {
+        "tile": "precincts/ezreal_camp/-88_-72_adventure",
+        "x": 7,
+        "y": 11,
+        "z": 9,
+        "east": -81,
+        "south": -63,
+        "installation_columns": 5,
+        "name": "阶梯探方",
+        "action": "brush",
+        "story": "刷去探方石刻的浮沙",
+        "field": {
+          "tile": "precincts/ezreal_camp/-120_-72_adventure",
+          "x": 3,
+          "y": 11,
+          "z": 3,
+          "east": -117,
+          "south": -69,
+          "name": "扫沙探方",
+          "clue": "用刷子轻扫易碎的石刻"
+        }
+      },
+      {
+        "tile": "precincts/ezreal_camp/40_-72_adventure",
+        "x": 6,
+        "y": 15,
+        "z": 14,
+        "east": 46,
+        "south": -58,
+        "installation_columns": 3,
+        "name": "出土古门",
+        "action": "compass",
+        "story": "在古门读出遗迹的来历"
+      }
+    ]
+  }
+]

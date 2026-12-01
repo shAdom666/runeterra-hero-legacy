@@ -63,9 +63,16 @@ public final class Runeterra {
     public static final DeferredItem<SpiritCharm> CHARM = ITEMS.registerItem("spirit_charm",
             SpiritCharm::new, new Item.Properties().stacksTo(1).rarity(Rarity.UNCOMMON));
 
+    public static final DeferredItem<MentorCompass> MENTOR_COMPASS = ITEMS.registerItem("mentor_compass",
+            MentorCompass::new, new Item.Properties().stacksTo(1));
+
+    private static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks("runeterra");
+    static final net.neoforged.neoforge.registries.DeferredBlock<TrailStation> TRAIL_STATION = BLOCKS.register("trail_station", TrailStation::new);
+
     public Runeterra(IEventBus bus) {
         ENTITIES.register(bus);
         ITEMS.register(bus);
+        BLOCKS.register(bus);
         STRUCTURES.register(bus);
         POOL_ELEMENTS.register(bus);
         PROCESSORS.register(bus);
@@ -81,6 +88,9 @@ public final class Runeterra {
     }
 
     private static void creativeTab(BuildCreativeModeTabContentsEvent event) {
-        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) event.accept(CHARM);
+        if (event.getTabKey() == CreativeModeTabs.TOOLS_AND_UTILITIES) {
+            event.accept(CHARM);
+            event.accept(MENTOR_COMPASS);
+        }
     }
 }

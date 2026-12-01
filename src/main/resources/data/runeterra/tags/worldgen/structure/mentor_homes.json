@@ -1,0 +1,19 @@
+{
+  "replace": false,
+  "values": [
+    "runeterra:ahri_shrine",
+    "runeterra:lux_observatory",
+    "runeterra:ashe_lodge",
+    "runeterra:garen_keep",
+    "runeterra:yasuo_dojo",
+    "runeterra:leona_bastion",
+    "runeterra:diana_cloister",
+    "runeterra:nami_sanctuary",
+    "runeterra:sona_pavilion",
+    "runeterra:vi_workshop",
+    "runeterra:ornn_forge",
+    "runeterra:zyra_conservatory",
+    "runeterra:thresh_belfry",
+    "runeterra:ezreal_camp"
+  ]
+}
