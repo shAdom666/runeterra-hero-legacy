@@ -7,7 +7,7 @@
 ## 安装与游玩
 
 1. 准备 Minecraft Java 版 **1.21.1** 和 NeoForge **21.1.266**。
-2. 体验 1.6.1 候选版时，将 `runeterra-1.6.1-save-candidate.jar` 放入独立游戏实例的 `mods` 文件夹，并移出旧版 `runeterra` JAR。请先使用新世界或存档副本。已发布的旧版也可单独下载。[下载 v1.0 安装包](https://github.com/shAdom666/runeterra-hero-legacy/releases/download/v1.0/runeterra-1.0.jar)
+2. 体验纪事重建测试版时，将 `runeterra-1.7-rebuilt-test.1.jar` 放入独立游戏实例的 `mods` 文件夹，并移出旧版 `runeterra` JAR。请先使用新世界或存档副本。已发布的旧版也可单独下载。[下载 v1.0 安装包](https://github.com/shAdom666/runeterra-hero-legacy/releases/download/v1.0/runeterra-1.0.jar)
 3. 在主世界探索新生成的区块，找到导师后右键交谈，按提示进行试炼。使用下面两条定位命令时，单人游戏需开启作弊，多人服务器需有 2 级或以上命令权限。在主世界输入 `/locate structure #runeterra:mentor_homes` 可寻找最近的导师住所；只想找阿狸时，输入 `/locate structure runeterra:ahri_shrine`。安装模组前已生成的区块不会补生成导师住所，旧存档可前往尚未探索的区域寻找。
 
 1.6.1 调整了单人退出时仍被生成任务占用的区块的卸载重试。两个同种子的临时生存世界快速走完整条主线后，均正常返回菜单；重开后保留了末站印台、14 章、终章及一本奖励书。多人及与其他 Mod 混装尚未验证。
@@ -53,6 +53,12 @@
 
 1.6 在每座主房的门内横廊增加了接回高层的游线。可以下到娜美的干式潮闸，从奥恩的低岩道走上炉谷连桥，或登上拉克丝的星盘。新游线随新的领地起点生成。[十四座主房的新空间、尺寸与走法](docs/mentor-galleries.md)
 
+## 领地纪事 · 重建测试版
+
+主手拿导师罗盘，副手拿普通火把。在导师主楼内对空使用罗盘，会收到本地第一条线索；依文字前往游廊观察，按提示平视、抬头或俯看，再对空使用。潜行使用只查看下一处的方位和高差，不消耗火把。每座领地有独立的三段故事，读完首次获得一本可翻阅的个人纪事。背包已满时会掉落在身边。可随时收起火把继续七印主线。
+
+本次从 `v1.6.1-rc.1` 独立重建。1.6 巨构的已保存游廊可直接探索；更早起点缺少游廊时罗盘会提示。程序按已保存的组件定位，不增建、清理或覆写玩家的建筑。个人纪事使用独立记录，不导入遗失的 1.7 / 1.7.1 测试版纪事。请先在副本中体验。
+
 ## 从源码构建
 
 使用 JDK 21，在仓库根目录运行对应命令。
@@ -62,4 +68,4 @@
 | Windows PowerShell | `.\gradlew.bat build` |
 | macOS 或 Linux | `./gradlew build` |
 
-本测试版构建产物位于 `build/libs/runeterra-1.6.1-save-candidate.jar`。角色模型、贴图和结构模板已包含在 `src/main/resources` 中，制作这些资源的脚本位于 `art`。
+本测试版构建产物位于 `build/libs/runeterra-1.7-rebuilt-test.1.jar`。角色模型、贴图和结构模板已包含在 `src/main/resources` 中，制作这些资源的脚本位于 `art`。

@@ -47,11 +47,11 @@ final class Expedition {
         return persisted.getCompound(KEY);
     }
 
-    private static StructureStart localStart(ServerPlayer player, BlockPos pos) {
+    static StructureStart localStart(ServerPlayer player, BlockPos pos) {
         return player.serverLevel().structureManager().getStructureWithPieceAt(pos,MentorCompass.HOMES);
     }
 
-    private static BlockPos position(StructureStart start, Point stop) {
+    static BlockPos position(StructureStart start, Point stop) {
         for (var part : start.getPieces()) {
             if (part instanceof PoolElementStructurePiece piece && piece.getElement() instanceof EstateSection section
                     && section.templatePath().equals(stop.tile())) {
@@ -61,7 +61,7 @@ final class Expedition {
         return null;
     }
 
-    private static Route route(ServerPlayer player, StructureStart start) {
+    static Route route(ServerPlayer player, StructureStart start) {
         if (!start.isValid()) return null;
         var id=player.serverLevel().registryAccess().registryOrThrow(net.minecraft.core.registries.Registries.STRUCTURE)
                 .getKey(start.getStructure());

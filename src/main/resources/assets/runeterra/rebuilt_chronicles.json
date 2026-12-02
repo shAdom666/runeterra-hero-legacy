@@ -1,0 +1,72 @@
+{
+  "ahri": {"title":"晾绢人的归路","clues":[
+    {"tile": "precincts/ahri_shrine/galleries/24_8", "x": 7, "y": 23, "z": 2, "gaze": "plain", "hint": "沿主厅横廊走到第一道朱门外的转角。", "text": "第一匹绢在这里晒干，门顶的灯还为送绢人留着。"},
+    {"tile": "precincts/ahri_shrine/galleries/40_-8", "x": 1, "y": 25, "z": 1, "gaze": "up", "hint": "穿过第二道门，沿内檐走到染绢院的折角。", "text": "樱木檐上挂着粉绢。从这儿看，第三门才框住月环。"},
+    {"tile": "precincts/ahri_shrine/galleries/56_8", "x": 9, "y": 40, "z": 8, "gaze": "down", "hint": "顺内檐上阶，走到回望染院的高廊转角。", "text": "高处望去，每幅绢都朝着回家的路。最后一幅留给没有名字的旅人。"}
+  ]},
+  "lux": {"title":"刻度之外","clues":[
+    {"tile": "precincts/lux_observatory/galleries/56_-24", "x": 0, "y": 26, "z": 2, "gaze": "up", "hint": "离开主楼走到第一道铜环前，仰视环顶。", "text": "一道窄光从铜环缺口挤进廊里。"},
+    {"tile": "precincts/lux_observatory/galleries/72_-8", "x": 7, "y": 38, "z": 10, "gaze": "plain", "hint": "沿径向桥横穿实验廊，走到远端折角。", "text": "桥面留下两行脚印，学徒总要来回核对两端读数。"},
+    {"tile": "precincts/lux_observatory/galleries/40_-24", "x": 13, "y": 59, "z": 6, "gaze": "down", "hint": "沿反折的阶廊登到露天星盘边，低头读刻度。", "text": "正午的光落在两刻之间。拉克丝在表外添了一个空格。"}
+  ]},
+  "ashe": {"title":"冰湾的空泊位","clues":[
+    {"tile": "precincts/ashe_lodge/galleries/-8_-40", "x": 6, "y": 24, "z": 6, "gaze": "plain", "hint": "在船坞入口沿雪橇道走到第一处平缓泊位。", "text": "泊位冰面上有两条浅痕，雪橇比返航的猎人先到了。"},
+    {"tile": "precincts/ashe_lodge/galleries/-24_-40", "x": 2, "y": 24, "z": 6, "gaze": "up", "hint": "沿直道走到船尾转折，抬头看白骨桁架。", "text": "桁架撑开整片屋顶，吊绳下留着修箭的净地。"},
+    {"tile": "precincts/ashe_lodge/galleries/-8_-72", "x": 8, "y": 38, "z": 14, "gaze": "down", "hint": "绕过船尾登上冰湾甲板，回看低处泊位。", "text": "空泊位旁还点着引路灯，等最后一支猎队回家。"}
+  ]},
+  "garen": {"title":"换防前一刻","clues":[
+    {"tile": "precincts/garen_keep/galleries/-8_8", "x": 5, "y": 25, "z": 8, "gaze": "plain", "hint": "走过第一处低军关，到转入第二折的岗口。", "text": "风沿门洞灌进来，巡哨在这里把旗卷紧。"},
+    {"tile": "precincts/garen_keep/galleries/-24_-8", "x": 7, "y": 30, "z": 0, "gaze": "up", "hint": "沿低墙绕进议院一侧，抬头辨认旗塔。", "text": "旗塔之间有一条恰能看见前哨的缝。"},
+    {"tile": "precincts/garen_keep/galleries/40_-8", "x": 5, "y": 49, "z": 13, "gaze": "down", "hint": "登巡墙走到临近主堡的折角，俯看来路。", "text": "沿墙守军依次接过岗哨，整条山路只换了一次旗。"}
+  ]},
+  "yasuo": {"title":"桥索听风","clues":[
+    {"tile": "precincts/yasuo_dojo/galleries/56_-8", "x": 11, "y": 26, "z": 3, "gaze": "plain", "hint": "沿门内低渡走到第一个回折处。", "text": "背风的亭口没有铃声，石上却有磨剑留下的细沙。"},
+    {"tile": "precincts/yasuo_dojo/galleries/40_-24", "x": 11, "y": 35, "z": 0, "gaze": "up", "hint": "过磨剑席，走到外侧桥亭，仰看链索。", "text": "风吹紧链条，桥亭先于高桥响了一声。"},
+    {"tile": "precincts/yasuo_dojo/galleries/72_-8", "x": 13, "y": 45, "z": 11, "gaze": "down", "hint": "顺桥亭上到高桥背风面的弯角，回看低渡。", "text": "最高处反而安静。渡客在这里听见自己停下的脚步。"}
+  ]},
+  "leona": {"title":"仪仗的影尺","clues":[
+    {"tile": "precincts/leona_bastion/galleries/24_-24", "x": 2, "y": 30, "z": 14, "gaze": "up", "hint": "沿最低的仪仗门前行，在第一处弯道看门楣。", "text": "最低的日门把影尖留给随队步行的人。"},
+    {"tile": "precincts/leona_bastion/galleries/40_8", "x": 0, "y": 39, "z": 3, "gaze": "plain", "hint": "穿过第二道高门，走到祭坛边缘的折角。", "text": "地砖上的分界将仪仗队分成迎光与背光两列。"},
+    {"tile": "precincts/leona_bastion/galleries/56_-24", "x": 10, "y": 58, "z": 9, "gaze": "down", "hint": "沿祭坛侧道登高，在接近日轮的转弯处俯视仪仗道。", "text": "门影落成一把长尺。最后一格不是时辰，是归队的位置。"}
+  ]},
+  "diana": {"title":"未合的月缘","clues":[
+    {"tile": "precincts/diana_cloister/galleries/8_24", "x": 6, "y": 23, "z": 14, "gaze": "plain", "hint": "穿过低暗廊，走到通向镜室的第一处弯角。", "text": "脚步放轻时，暗廊里先浮出一条白边。"},
+    {"tile": "precincts/diana_cloister/galleries/-8_56", "x": 4, "y": 29, "z": 1, "gaze": "up", "hint": "沿月牙缺口走到镜室远角，抬头找镜框。", "text": "镜框并没有合拢；空隙恰好容得下一弯月。"},
+    {"tile": "precincts/diana_cloister/galleries/8_56", "x": 3, "y": 37, "z": 15, "gaze": "down", "hint": "顺弯月外缘走到回程月台，低头看暗廊。", "text": "三面月镜照向同一条归路，缺了一角也能照亮行人。"}
+  ]},
+  "nami": {"title":"船闸里的夜班","clues":[
+    {"tile": "precincts/nami_sanctuary/galleries/8_8", "x": 12, "y": 19, "z": 2, "gaze": "down", "hint": "沿干廊走到下行梯头，低头辨认水线。", "text": "高水线的刻痕比手掌宽，那晚有人整夜没有离开。"},
+    {"tile": "precincts/nami_sanctuary/galleries/-24_8", "x": 10, "y": 9, "z": 2, "gaze": "up", "hint": "沿干道下到潜潮窗尽头，在反折登高前抬头。", "text": "两闸之间的玻璃把浪声留在外面，值更人能听见同伴的脚步。"},
+    {"tile": "precincts/nami_sanctuary/galleries/8_40", "x": 3, "y": 44, "z": 14, "gaze": "plain", "hint": "沿船尾反折登高，走到通往领航层的外侧弯角。", "text": "从上一班到下一班，交出去的不是潮尺，是一条干燥的回家路。"}
+  ]},
+  "sona": {"title":"留给迟到者的席位","clues":[
+    {"tile": "precincts/sona_pavilion/galleries/24_-8", "x": 13, "y": 22, "z": 15, "gaze": "plain", "hint": "从排演场窄口走进低席，到第一处转角停下。", "text": "第一排空出半个身位，抄谱人可以安静穿过。"},
+    {"tile": "precincts/sona_pavilion/galleries/40_-24", "x": 12, "y": 22, "z": 10, "gaze": "up", "hint": "横穿排演席到远壁一侧，抬头看铜音管。", "text": "一排音管高低错开，余音会沿座次慢慢退去。"},
+    {"tile": "precincts/sona_pavilion/galleries/72_-8", "x": 4, "y": 35, "z": 12, "gaze": "down", "hint": "走到悬席后面的折角，从高处回望台口。", "text": "迟来的人也能从悬席看清指挥的手。这一席一直留着。"}
+  ]},
+  "vi": {"title":"停机检修单","clues":[
+    {"tile": "precincts/vi_workshop/galleries/8_-56", "x": 5, "y": 22, "z": 9, "gaze": "plain", "hint": "走进锯齿顶工坊，到泵厅入口的平台。", "text": "装配台边留出一人宽的通道，换班也不用停工。"},
+    {"tile": "precincts/vi_workshop/galleries/-8_-40", "x": 2, "y": 29, "z": 14, "gaze": "up", "hint": "沿双机旁走到抬升平台，抬头寻找吊链。", "text": "飞轮之间的吊具只够吊一台泵，两班人得共用。"},
+    {"tile": "precincts/vi_workshop/galleries/8_-24", "x": 0, "y": 42, "z": 15, "gaze": "down", "hint": "循检修道到行车架外角，俯视泵厅。", "text": "两条检修线在高处并成一条，工单上因此只有一个签名处。"}
+  ]},
+  "ornn": {"title":"炉谷交班","clues":[
+    {"tile": "precincts/ornn_forge/galleries/56_-8", "x": 2, "y": 31, "z": 2, "gaze": "up", "hint": "穿过黑岩咽道，抵达低顶尽头时抬头。", "text": "咽道顶板被烟熏黑，过了这一截才听得见炉谷回声。"},
+    {"tile": "precincts/ornn_forge/galleries/56_8", "x": 13, "y": 31, "z": 14, "gaze": "plain", "hint": "沿峡底边缘走到第二把悬锤这一侧的转角。", "text": "锤影尽头留着一块冷地，交班人把工具搁在这里。"},
+    {"tile": "precincts/ornn_forge/galleries/88_-8", "x": 4, "y": 54, "z": 7, "gaze": "down", "hint": "沿炉谷外侧登上连桥，在高处折角俯视炉床。", "text": "两把锤同时歇下时，炉床的余光刚好照亮回桥。"}
+  ]},
+  "zyra": {"title":"温室里的渡粉人","clues":[
+    {"tile": "precincts/zyra_conservatory/galleries/24_8", "x": 10, "y": 25, "z": 13, "gaze": "plain", "hint": "走进第一间叶房的育苗区，到廊口转角。", "text": "育苗盆排成窄道，园丁走过时不会碰落花粉。"},
+    {"tile": "precincts/zyra_conservatory/galleries/24_-8", "x": 10, "y": 25, "z": 6, "gaze": "up", "hint": "横过相交的玻璃叶房，到第二处转角仰望叶刺。", "text": "刺尖穿出玻璃顶，把风引向更深处的花房。"},
+    {"tile": "precincts/zyra_conservatory/galleries/56_8", "x": 0, "y": 41, "z": 11, "gaze": "down", "hint": "沿授粉栈桥升到能回看三间叶房的折角。", "text": "花粉乘着屋顶之间的风越过矮墙，园丁不用再背着它爬梯。"}
+  ]},
+  "thresh": {"title":"沉钟值夜录","clues":[
+    {"tile": "precincts/thresh_belfry/galleries/8_-24", "x": 12, "y": 17, "z": 7, "gaze": "down", "hint": "从入口下到渡监登记席，在低廊折角低头。", "text": "登记桌比入口低了几级，水退后脚印仍留在这里。"},
+    {"tile": "precincts/thresh_belfry/galleries/-8_-40", "x": 6, "y": 28, "z": 2, "gaze": "up", "hint": "从低廊绕进第二口钟井，抬头找吊钟。", "text": "钟被悬在视线以外，第一个听见它的是井下的人。"},
+    {"tile": "precincts/thresh_belfry/galleries/8_-24", "x": 2, "y": 56, "z": 12, "gaze": "down", "hint": "登上链桥走到高层回折处，低头看渡监。", "text": "从桥上数一遍牢廊的灯，空着的位置也在值夜录里。"}
+  ]},
+  "ezreal": {"title":"剖岩工作笔记","clues":[
+    {"tile": "precincts/ezreal_camp/galleries/72_-8", "x": 4, "y": 17, "z": 7, "gaze": "plain", "hint": "沿剖岩入口下探，走到记录室前的低层转角。", "text": "墙上的凿痕一年比一年深，记录台却一直放在原处。"},
+    {"tile": "precincts/ezreal_camp/galleries/72_8", "x": 4, "y": 17, "z": 14, "gaze": "up", "hint": "沿下层甬道走到最外端，仰看阶冠。", "text": "三层阶冠的石色各异，原来这座库不是一次挖成的。"},
+    {"tile": "precincts/ezreal_camp/galleries/104_-8", "x": 8, "y": 40, "z": 15, "gaze": "down", "hint": "循另一侧翻层甬道上到外角，俯看遗库断面。", "text": "从上层看，图上的空白是留给下一支勘探队的入口。"}
+  ]}
+}

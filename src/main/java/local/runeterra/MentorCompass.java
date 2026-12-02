@@ -30,13 +30,18 @@ public final class MentorCompass extends Item {
     @Override
     public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> lines, TooltipFlag flag) {
         lines.add(Component.translatable(TEXT + "hint"));
+        lines.add(Component.translatable(TEXT + "chronicle"));
     }
 
     @Override
     public InteractionResultHolder<ItemStack> use(Level level, Player player, InteractionHand hand) {
         ItemStack stack = player.getItemInHand(hand);
         if (level instanceof ServerLevel server && !player.getCooldowns().isOnCooldown(this)) {
-            if (player.isShiftKeyDown()) {
+            if (hand == InteractionHand.MAIN_HAND && player.getOffhandItem().is(net.minecraft.world.item.Items.TORCH)
+                    && player instanceof net.minecraft.server.level.ServerPlayer traveler) {
+                EstateChronicle.use(traveler, player.isShiftKeyDown());
+                player.getCooldowns().addCooldown(this, 8);
+            } else if (player.isShiftKeyDown()) {
                 player.sendSystemMessage(Component.translatable(TEXT + "guide"));
                 for (Champion hero : Champion.ALL) {
                     player.sendSystemMessage(Component.translatable(TEXT + "entry",
