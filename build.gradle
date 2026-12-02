@@ -3,7 +3,7 @@ plugins {
     id 'net.neoforged.moddev'
 }
 
-version = '1.7-rebuilt-test.1'
+version = '1.9-fieldnotes-test.1'
 group = 'local.runeterra'
 java.toolchain.languageVersion = JavaLanguageVersion.of(21)
 neoForge {

@@ -1,6 +1,8 @@
 package local.runeterra;
 
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.particles.ParticleType;
+import net.minecraft.core.particles.SimpleParticleType;
 import net.minecraft.world.entity.EntityType;
 import net.minecraft.world.entity.MobCategory;
 import net.minecraft.world.entity.ai.attributes.Attributes;
@@ -22,6 +24,10 @@ import net.neoforged.neoforge.registries.DeferredRegister;
 public final class Runeterra {
     private static final DeferredRegister<EntityType<?>> ENTITIES =
             DeferredRegister.create(BuiltInRegistries.ENTITY_TYPE, "runeterra");
+    private static final DeferredRegister<ParticleType<?>> PARTICLES =
+            DeferredRegister.create(BuiltInRegistries.PARTICLE_TYPE, "runeterra");
+    static final DeferredHolder<ParticleType<?>,SimpleParticleType> SCENT_MOTH =
+            PARTICLES.register("scent_moth", () -> new SimpleParticleType(false));
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems("runeterra");
     private static final DeferredRegister<StructureType<?>> STRUCTURES =
             DeferredRegister.create(BuiltInRegistries.STRUCTURE_TYPE, "runeterra");
@@ -71,6 +77,7 @@ public final class Runeterra {
 
     public Runeterra(IEventBus bus) {
         ENTITIES.register(bus);
+        PARTICLES.register(bus);
         ITEMS.register(bus);
         BLOCKS.register(bus);
         STRUCTURES.register(bus);

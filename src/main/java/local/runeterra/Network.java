@@ -57,6 +57,7 @@ public final class Network {
     @SubscribeEvent
     public static void register(RegisterPayloadHandlersEvent event) {
         var registrar = event.registrar("4");
+        SideNetwork.register(registrar);
         registrar.playToServer(Cast.TYPE, Cast.CODEC, (cast, context) -> {
             if (cast.slot < 4 && Math.abs(cast.forward) <= 1 && Math.abs(cast.left) <= 1) {
                 AhriSkills.cast((ServerPlayer) context.player(), cast.slot, cast.forward, cast.left);
