@@ -97,6 +97,7 @@ def save_tiles(route, blocks):
 if __name__=='__main__':
     from crownstage import build_keep, build_pavilion
     from watersheds import build_outer
+    from moonstep import build_court as build_moonstep
     from windseed import build_court as build_windseed
     from starmoon import build_court
     for hero,route in ROADS.items():
@@ -104,6 +105,8 @@ if __name__=='__main__':
             save_tiles(route, build_keep(route))
         elif hero == 'sona':
             save_tiles(route, build_pavilion(route))
+        elif hero in ('ahri', 'ezreal'):
+            save_tiles(route, build_moonstep(hero, route))
         elif hero in ('yasuo', 'zyra'):
             save_tiles(route, build_windseed(hero, route))
         elif hero in ('lux', 'diana'):
