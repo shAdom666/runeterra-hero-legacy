@@ -396,5 +396,22 @@
   "sidepath.runeterra.roads.diana.5": "穿过月门前的平台。",
   "sidepath.runeterra.roads.diana.6": "沿下行台阶进入原月庭。",
   "sidepath.runeterra.roads.diana.cut": "钻进覆顶的影廊，在月门前回到大道。",
-  "sidepath.runeterra.roads.link.diana": "月庭藏着一张折光图。下一站可以去拉克丝的天文馆。"
+  "sidepath.runeterra.roads.link.diana": "月庭藏着一张折光图。下一站可以去拉克丝的天文馆。",
+  "sidepath.runeterra.roads.yasuo.1": "沿林间长道找到风字岔口。",
+  "sidepath.runeterra.roads.yasuo.2": "登上听风坡。",
+  "sidepath.runeterra.roads.yasuo.3": "穿过挑檐风门。",
+  "sidepath.runeterra.roads.yasuo.4": "沿高处风桥向前。",
+  "sidepath.runeterra.roads.yasuo.5": "顺林边平台转向馆门。",
+  "sidepath.runeterra.roads.yasuo.6": "走完最后一段直路，进入原道场。",
+  "sidepath.runeterra.roads.yasuo.cut": "从低处的竹径绕过风桥，在馆门步道前汇合。",
+  "sidepath.runeterra.roads.link.yasuo": "答谢札提到婕拉的种穹；可去她的温室继续探索。",
+  "sidepath.runeterra.roads.zyra.1": "沿花砖大道找到根径岔口。",
+  "sidepath.runeterra.roads.zyra.2": "渐渐爬上育苗坡。",
+  "sidepath.runeterra.roads.zyra.3": "跟着玻璃肋架转向种穹。",
+  "sidepath.runeterra.roads.zyra.4": "登上种穹的高台。",
+  "sidepath.runeterra.roads.zyra.5": "沿种床边过桥。",
+  "sidepath.runeterra.roads.zyra.6": "顺坡下至玻璃阶。",
+  "sidepath.runeterra.roads.zyra.7": "沿亮着绿灯的长廊进入原温室。",
+  "sidepath.runeterra.roads.zyra.cut": "沿低处根径绕过种穹，到玻璃阶汇合。",
+  "sidepath.runeterra.roads.link.zyra": "苗圃的风向标指向亚索的道场。"
 }

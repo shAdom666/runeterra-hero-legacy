@@ -396,5 +396,22 @@
   "sidepath.runeterra.roads.diana.5": "Cross the court in front of the moon gate.",
   "sidepath.runeterra.roads.diana.6": "Descend the final steps to the original cloister door.",
   "sidepath.runeterra.roads.diana.cut": "Take the covered shadow passage and rejoin the avenue at the gate.",
-  "sidepath.runeterra.roads.link.diana": "A prism diagram points to Lux’s observatory."
+  "sidepath.runeterra.roads.link.diana": "A prism diagram points to Lux’s observatory.",
+  "sidepath.runeterra.roads.yasuo.1": "Follow the wooded avenue to the wind-marked fork.",
+  "sidepath.runeterra.roads.yasuo.2": "Climb the windward slope.",
+  "sidepath.runeterra.roads.yasuo.3": "Pass beneath the rising eaves of the wind gate.",
+  "sidepath.runeterra.roads.yasuo.4": "Follow the high wind bridge.",
+  "sidepath.runeterra.roads.yasuo.5": "Turn toward the hall along the woodland terrace.",
+  "sidepath.runeterra.roads.yasuo.6": "Continue straight to the original dojo gallery.",
+  "sidepath.runeterra.roads.yasuo.cut": "Take the low bamboo path to skip the bridge and rejoin the approach.",
+  "sidepath.runeterra.roads.link.yasuo": "A note points toward Zyra’s seed vault.",
+  "sidepath.runeterra.roads.zyra.1": "Follow the flower-brick avenue to the root-path fork.",
+  "sidepath.runeterra.roads.zyra.2": "Climb the nursery slope.",
+  "sidepath.runeterra.roads.zyra.3": "Follow the glass ribs toward the seed vault.",
+  "sidepath.runeterra.roads.zyra.4": "Climb onto the upper seed terrace.",
+  "sidepath.runeterra.roads.zyra.5": "Cross beside the planter beds.",
+  "sidepath.runeterra.roads.zyra.6": "Descend toward the glass landing.",
+  "sidepath.runeterra.roads.zyra.7": "Follow the green lamps into the original conservatory.",
+  "sidepath.runeterra.roads.zyra.cut": "Take the low root path around the seed vault and rejoin at the glass landing.",
+  "sidepath.runeterra.roads.link.zyra": "The nursery’s wind vane points to Yasuo’s dojo."
 }
