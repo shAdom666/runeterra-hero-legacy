@@ -17,7 +17,6 @@ import net.minecraft.world.phys.Vec3;
 /** The same local coordinates feed the template writer and the hand-held compass. */
 final class Wayroads {
     private record Road(String estate, String next, int[][] main, int[][] cut, int[] inside) {}
-    private record Leg(BlockPos target, int index, double distance) {}
     private static final Map<String,Road> ROADS;
     static {
         try (var reader = new InputStreamReader(Objects.requireNonNull(Wayroads.class.getResourceAsStream(
@@ -29,18 +28,12 @@ final class Wayroads {
     private static BlockPos point(PoolElementStructurePiece piece, BlockPos origin, int[] v) {
         return origin.offset(new BlockPos(v[0],v[1],v[2]).rotate(piece.getRotation()));
     }
-    private static Leg nearest(List<BlockPos> path, Vec3 feet) {
-        Leg best=null;
-        for (int i=1; i<path.size(); i++) {
-            var a=Vec3.atBottomCenterOf(path.get(i-1));
-            var b=Vec3.atBottomCenterOf(path.get(i));
-            var line=b.subtract(a);
-            double t=Math.clamp(feet.subtract(a).dot(line)/line.lengthSqr(),0,1);
-            double d=feet.distanceToSqr(a.add(line.scale(t)));
-            int target=feet.distanceToSqr(b)<9 && i+1<path.size()?i+1:i;
-            if(best==null || d<best.distance) best=new Leg(path.get(target),target,d);
-        }
-        return best;
+    private static RoadCourse.Point coursePoint(BlockPos pos) {
+        return new RoadCourse.Point(pos.getX(), pos.getY(), pos.getZ());
+    }
+
+    private static List<RoadCourse.Point> course(PoolElementStructurePiece piece, BlockPos origin, int[][] points) {
+        return java.util.Arrays.stream(points).map(v -> coursePoint(point(piece,origin,v))).toList();
     }
 
     private static final String BOOK = "RuneterraWaybook";
@@ -97,21 +90,20 @@ final class Wayroads {
             }
             return false;
         }
-        var main=java.util.Arrays.stream(road.main).map(v->point(piece,origin,v)).toList();
-        var cut=java.util.Arrays.stream(road.cut).map(v->point(piece,origin,v)).toList();
-        var avenue=nearest(main,feet);
-        var passage=nearest(cut,feet);
-        if(Math.min(avenue.distance,passage.distance)>100)return false;
+        var main=course(piece,origin,road.main);
+        var cut=course(piece,origin,road.cut);
+        var leg=RoadCourse.guide(main,cut,feet.x-0.5,feet.y,feet.z-0.5);
+        if(leg==null || leg.distance()>100)return false;
         if(!built) {
             player.sendSystemMessage(Sidepaths.msg("roads.legacy"));
             bearing(player,door);
             return true;
         }
-        boolean shortcut=passage.distance+2.25<avenue.distance;
-        var leg=shortcut?passage:avenue;
-        player.sendSystemMessage(Sidepaths.msg("roads.next",Sidepaths.msg("roads."+route.hero()+"."+
-                (shortcut?"cut":Integer.toString(leg.index))),Math.round(Math.sqrt(player.blockPosition().distSqr(leg.target)))));
-        bearing(player,leg.target);
+        var target=new BlockPos(leg.point().x(),leg.point().y(),leg.point().z());
+        long meters=Math.round(Math.sqrt(feet.distanceToSqr(Vec3.atBottomCenterOf(target))));
+        String key="roads."+route.hero()+"."+(leg.shortcut()?"cut":Integer.toString(leg.mainIndex()));
+        player.sendSystemMessage(Sidepaths.msg("roads.next",Sidepaths.msg(key),meters));
+        bearing(player,target);
         return true;
     }
 }
