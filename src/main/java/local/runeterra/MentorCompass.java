@@ -62,6 +62,45 @@ public final class MentorCompass extends Item {
                 if (player instanceof net.minecraft.server.level.ServerPlayer traveler && hand == InteractionHand.MAIN_HAND
                         && player.getOffhandItem().is(net.minecraft.world.item.Items.PAPER)) {
                     player.sendSystemMessage(locateChapter(server, traveler));
+                } else if (hand == InteractionHand.MAIN_HAND && player.getOffhandItem().is(net.minecraft.world.item.Items.SPYGLASS)
+                        && player instanceof net.minecraft.server.level.ServerPlayer traveler && Sidepaths.data(traveler).getBoolean("lux")) {
+                    var notes = Sidepaths.data(traveler);
+                    if (notes.contains("GarenGate",net.minecraft.nbt.Tag.TAG_LONG)) {
+                        var gate = net.minecraft.core.BlockPos.of(notes.getLong("GarenGate"));
+                        player.sendSystemMessage(Sidepaths.msg("garen.known",gate.getX(),gate.getZ()));
+                    } else {
+                        var result = locateEstate(server, player, "garen_keep");
+                        player.sendSystemMessage(result == null ? Sidepaths.msg("garen.missing") : result);
+                    }
+                 } else if (hand==InteractionHand.MAIN_HAND && player.getOffhandItem().is(net.minecraft.world.item.Items.MAP)
+                        && player instanceof net.minecraft.server.level.ServerPlayer traveler) {
+                    String target=SurveyAtlas.destination(traveler);
+                    if(target==null) player.sendSystemMessage(Sidepaths.msg("atlas.bearing"));
+                    else {
+                        var result=locateEstate(server,player,target);
+                        player.sendSystemMessage(result==null?Sidepaths.msg("eclipse.missing",Component.translatable("structure.runeterra."+target)):result);
+                    }
+                } else if (hand==InteractionHand.MAIN_HAND && player.getOffhandItem().is(net.minecraft.world.item.Items.CHAIN)
+                        && player instanceof net.minecraft.server.level.ServerPlayer traveler) {
+                    String target=Deepworks.destination(traveler);
+                    if(target==null) player.sendSystemMessage(Sidepaths.msg("deep.bearing"));
+                    else {
+                        var result=locateEstate(server,player,target);
+                        player.sendSystemMessage(result==null?Sidepaths.msg("eclipse.missing",Component.translatable("structure.runeterra."+target)):result);
+                    }
+                } else if (hand==InteractionHand.MAIN_HAND && player.getOffhandItem().is(net.minecraft.world.item.Items.COPPER_INGOT)
+                        && player instanceof net.minecraft.server.level.ServerPlayer traveler) {
+                    String target=Eclipse.destination(traveler);
+                    if(target==null) player.sendSystemMessage(Sidepaths.msg("eclipse.bearing"));
+                    else {
+                        var result=locateEstate(server,player,target);
+                        player.sendSystemMessage(result==null?Sidepaths.msg("eclipse.missing",Component.translatable("structure.runeterra."+target)):result);
+                    }
+                } else if (hand==InteractionHand.MAIN_HAND && player.getOffhandItem().is(net.minecraft.world.item.Items.AMETHYST_SHARD)
+                        && player instanceof net.minecraft.server.level.ServerPlayer traveler && WindStrings.destination(traveler)!=null) {
+                    var target=WindStrings.destination(traveler);
+                    var result=locateEstate(server,player,target);
+                    player.sendSystemMessage(result==null?Sidepaths.msg("duet.missing",Component.translatable("structure.runeterra."+target)):result);
                 } else player.sendSystemMessage(locate(server, player));
             }
         }
@@ -71,7 +110,13 @@ public final class MentorCompass extends Item {
     private static Component locateChapter(ServerLevel level, net.minecraft.server.level.ServerPlayer player) {
         var goal=Expedition.destination(player);
         if (goal==null) return Component.literal("十四卷行记均已归档。收起副手的纸即可寻找最近的导师。");
-        var id=ResourceLocation.fromNamespaceAndPath("runeterra",goal.structure());
+        var result=locateEstate(level,player,goal.structure());
+        if (result!=null) return result;
+        return Component.literal("盟约寻路 · "+goal.title()+"：此处未探测到目标领地。移动到其他区域再试。");
+    }
+
+    private static Component locateEstate(ServerLevel level,Player player,String structure) {
+        var id=ResourceLocation.fromNamespaceAndPath("runeterra",structure);
         var registry=level.registryAccess().registryOrThrow(Registries.STRUCTURE);
         var holder=registry.getHolder(net.minecraft.resources.ResourceKey.create(Registries.STRUCTURE,id));
         if (holder.isPresent() && level.structureManager().shouldGenerateStructures()) {
@@ -80,7 +125,7 @@ public final class MentorCompass extends Item {
             if (found!=null) return Component.translatable(TEXT+"found",Component.translatable(id.toLanguageKey("structure")),
                     found.getFirst().getX(),found.getFirst().getZ());
         }
-        return Component.literal("盟约寻路 · "+goal.title()+"：此处未探测到目标领地。移动到其他区域再试。");
+        return null;
     }
 
     private static Component locate(ServerLevel level, Player player) {

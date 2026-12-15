@@ -29,6 +29,18 @@ final class SideView {
         var mc=Minecraft.getInstance();var d=v.data();
         if(v.kind()==0){
             seat=BlockPos.of(d.getLong("Anchor"));facing=Direction.from2DDataValue(d.getInt("Facing"));remaining=480;
+        }else if(v.kind()==5){
+            int mode=d.getInt("Mode"),token=d.getInt("Token");
+            if(mode==0)mc.setScreen(new SectionScreen(token,d.getIntArray("Levels"),d.getIntArray("Strips")));
+            else if(mc.screen instanceof SectionScreen screen && screen.token==token){
+                if(mode<0)mc.setScreen(null);else screen.update(d.getIntArray("Strips"),mode);
+            }
+        }else if(v.kind()==4){
+            int token=d.getInt("Token"), mode=d.getInt("Mode");
+            if(mode==0)mc.setScreen(new PumpScreen(token,d.getInt("A"),d.getInt("B")));
+            else if(mc.screen instanceof PumpScreen screen && screen.token==token){
+                if(mode<0)mc.setScreen(null);else screen.update(d.getInt("A"),d.getInt("B"),mode);
+            }
         }else if(v.kind()==3){
             ScentMoth.show(d.getInt("Stage"));
         }else if(v.kind()==2){

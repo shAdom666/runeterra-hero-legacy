@@ -42,6 +42,18 @@ final class Sidepaths {
     private static final Map<ServerPlayer,Session> ACTIVE=new WeakHashMap<>();
 
     static Component msg(String key,Object... args){return Component.translatable("sidepath.runeterra."+key,args);}
+    static void bearing(ServerPlayer p,BlockPos target) {
+        bearing(p,target,"bearing","coordinates");
+    }
+    static void bearing(ServerPlayer p,BlockPos target,String directionKey,String coordinatesKey) {
+        int dx=target.getX()-p.getBlockX(), dz=target.getZ()-p.getBlockZ();
+        int rise=target.getY()-p.getBlockY();
+        if (dx!=0 || dz!=0) {
+            var dir=Direction.getNearest(dx,0,dz);
+            p.sendSystemMessage(msg(directionKey,msg("dir."+dir.getName()),rise));
+        }
+        p.sendSystemMessage(msg(coordinatesKey,target.getX(),target.getY(),target.getZ()));
+    }
     static boolean equipped(ServerPlayer p){
         return p.getMainHandItem().is(Runeterra.MENTOR_COMPASS.get()) && p.getOffhandItem().is(Items.FEATHER);
     }
@@ -50,34 +62,48 @@ final class Sidepaths {
         if (!root.contains(KEY,10)) root.put(KEY,new CompoundTag());
         return root.getCompound(KEY);
     }
+    private static final String[] HEROES=new String[]{"ahri","nami","ornn","lux","zyra","garen","yasuo","sona","leona","diana","vi","thresh","ashe","ezreal"};
+    private static int owned(CompoundTag d){
+        int count=0;for(String hero:HEROES)if(d.getBoolean(hero))count++;
+        return count;
+    }
     static void award(ServerPlayer p,String hero){
         var d=data(p);
         if (d.getBoolean(hero)) {p.sendSystemMessage(msg("already",msg(hero+".page")));return;}
         d.putBoolean(hero,true);
         p.sendSystemMessage(msg("new",msg(hero+".page")));
         p.sendSystemMessage(msg(hero+".story"));
+        if(owned(d)==HEROES.length)p.sendSystemMessage(msg("atlas.complete"));
     }
 
     static void use(ServerPlayer p){
         if (p.isSpectator())return;
         if (p.isShiftKeyDown()){
             var d=data(p);p.sendSystemMessage(msg("index"));
-            for(String hero: new String[]{"ahri","nami","ornn","lux","zyra"}) if(d.getBoolean(hero))
+            p.sendSystemMessage(msg("atlas.count",owned(d),HEROES.length));
+            var missing=Component.empty();
+            for(String id:HEROES)if(!d.getBoolean(id)){
+                if(!missing.getSiblings().isEmpty())missing.append(" · ");
+                missing.append(Component.translatable("entity.runeterra."+id));
+            }
+            if(!missing.getSiblings().isEmpty())p.sendSystemMessage(msg("atlas.unread",missing));
+            for(String hero: HEROES) if(d.getBoolean(hero))
                 p.sendSystemMessage(msg("entry",msg(hero+".page"),msg(hero+".story")));
         }
         if(p.level().dimension()!=Level.OVERWORLD){p.sendSystemMessage(msg("world"));return;}
         var start=Expedition.localStart(p,p.blockPosition());
         var route=Expedition.route(p,start);
+        if (Wayroads.guide(p,route,start)) return;
         if (GalleryWalk.use(p,route,start)) return;
         var site=route==null?null:SITES.get(route.hero());
-        if(site==null){p.sendSystemMessage(msg("where"));return;}
+        if(site==null){p.sendSystemMessage(msg("where"));Wayroads.recall(p);return;}
         for(var part:start.getPieces()){
             if(part instanceof PoolElementStructurePiece piece && piece.getElement() instanceof EstateSection section
                     && section.templatePath().equals(site.tile)){
                 var feet=piece.getPosition().offset(new BlockPos(site.x,site.y,site.z).rotate(piece.getRotation()));
                 var place=new Place(site,feet,piece.getRotation().rotate(Direction.NORTH));
                 if(p.isShiftKeyDown() || !place.near(p)){
-                    p.sendSystemMessage(msg(site.hero+".route"));if(p.isShiftKeyDown()) p.sendSystemMessage(msg("coordinates",feet.getX(),feet.getY(),feet.getZ()));
+                    p.sendSystemMessage(msg(site.hero+".route"));if(p.isShiftKeyDown()) bearing(p,feet);
                     return;
                 }
                 act(p,place);return;
@@ -131,6 +157,11 @@ final class Sidepaths {
     @SubscribeEvent static void tick(PlayerTickEvent.Post e){
         if(!(e.getEntity() instanceof ServerPlayer p))return;
         GalleryWalk.tick(p);
+        WatchRelay.tick(p);
+        WindStrings.tick(p);
+        Eclipse.tick(p);
+        Deepworks.tick(p);
+        SurveyAtlas.tick(p);
         var s=ACTIVE.get(p);if(s==null)return;
         long age=p.level().getGameTime()-s.start;
         if(!equipped(p)||!p.isAlive()||p.isSpectator()||p.level().dimension()!=Level.OVERWORLD||!s.place.near(p)

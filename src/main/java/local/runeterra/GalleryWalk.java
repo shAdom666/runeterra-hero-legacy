@@ -15,7 +15,7 @@ import net.neoforged.neoforge.network.PacketDistributor;
 
 /** A traveler uses the saved gallery pieces even in an already explored world. */
 final class GalleryWalk {
-    private record Mark(int x, int y, int z) {
+    record Mark(int x, int y, int z) {
         BlockPos resolve(StructureStart start, String estate) {
             int tx = Math.floorDiv(x + 8, 16) * 16 - 8;
             int tz = Math.floorDiv(z + 8, 16) * 16 - 8;
@@ -40,14 +40,37 @@ final class GalleryWalk {
     static boolean use(ServerPlayer player, Expedition.Route route, StructureStart start) {
         if (route == null) return false;
         boolean lux = route.hero().equals("lux");
-        if (!lux && !route.hero().equals("zyra")) return false;
+        boolean keep = route.hero().equals("garen");
+        var marks=switch(route.hero()){
+            case "ashe" -> SurveyAtlas.RIDGE;
+            case "ezreal" -> SurveyAtlas.DIG;
+            case "vi" -> Deepworks.PUMP;
+            case "thresh" -> Deepworks.BELL;
+            case "lux" -> OBSERVATORY;
+            case "zyra" -> GARDEN;
+            case "garen" -> WatchRelay.POSTS;
+            case "leona" -> Eclipse.SUN;
+            case "diana" -> Eclipse.MOON;
+            case "yasuo" -> WindStrings.DOJO;
+            case "sona" -> WindStrings.HALL;
+            default -> List.<Mark>of();
+        };
+        if(marks.isEmpty())return false;
         var positions = new ArrayList<BlockPos>();
-        for (var mark : lux ? OBSERVATORY : GARDEN) {
+        for (var mark : marks) {
             var pos = mark.resolve(start, route.structure());
             if (pos == null) { say(player, "old"); return true; }
             positions.add(pos);
         }
-        if (lux) observatory(player, positions);
+        if(marks==SurveyAtlas.RIDGE)SurveyAtlas.lodge(player,positions);
+        else if(marks==SurveyAtlas.DIG)SurveyAtlas.dig(player,positions);
+        else if(marks==Deepworks.PUMP)Deepworks.pump(player,positions);
+        else if(marks==Deepworks.BELL)Deepworks.bell(player,positions);
+        else if(route.hero().equals("leona"))Eclipse.sun(player,positions);
+        else if(route.hero().equals("diana"))Eclipse.moon(player,positions);
+        else if(marks==WindStrings.DOJO||marks==WindStrings.HALL)WindStrings.use(player,positions,marks==WindStrings.DOJO);
+        else if (keep) WatchRelay.use(player, positions);
+        else if (lux) observatory(player, positions);
         else garden(player, positions);
         return true;
     }
@@ -59,7 +82,7 @@ final class GalleryWalk {
     }
     private static void hint(ServerPlayer p, String key, BlockPos dest) {
         say(p,key);
-        if (p.isShiftKeyDown()) say(p,"coordinates",dest.getX(),dest.getY(),dest.getZ());
+        if (p.isShiftKeyDown()) Sidepaths.bearing(p,dest);
     }
     private static void observatory(ServerPlayer p, List<BlockPos> points) {
         boolean plate = Sidepaths.data(p).getBoolean("LuxPlate");
@@ -92,7 +115,9 @@ final class GalleryWalk {
         }
         if (c.phase == 0) { show(p,c,2); return; }
         if (c.pole != action) { show(p,c,3); return; }
-        Sidepaths.award(p,"lux"); show(p,c,4);
+        Sidepaths.award(p,"lux");
+        if (!Sidepaths.data(p).getBoolean("garen")) say(p,"garen.letter");
+        show(p,c,4);
         CHARTS.remove(p);
     }
     private static boolean ready(ServerPlayer p) {

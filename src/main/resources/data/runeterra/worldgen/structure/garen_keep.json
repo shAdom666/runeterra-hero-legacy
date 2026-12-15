@@ -2147,6 +2147,76 @@
       "width": 16,
       "depth": 16,
       "gallery": true
+    },
+    {
+      "x": -72,
+      "z": 88,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -56,
+      "z": 72,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -56,
+      "z": 88,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -56,
+      "z": 104,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -40,
+      "z": 88,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -40,
+      "z": 104,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -24,
+      "z": 72,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -24,
+      "z": 88,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -24,
+      "z": 104,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": -8,
+      "z": 72,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
     }
   ],
   "monumental": true

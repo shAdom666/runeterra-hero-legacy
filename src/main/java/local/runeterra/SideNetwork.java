@@ -27,7 +27,21 @@ final class SideNetwork {
                 (b,v)->b.writeInt(v.token).writeByte(v.action),b->new Star(b.readInt(),b.readUnsignedByte()));
         public Type<Star> type(){return TYPE;}
     }
+    record Valve(int token,int action) implements CustomPacketPayload {
+        static final Type<Valve> TYPE=new Type<>(ResourceLocation.parse("runeterra:pump_valve"));
+        static final StreamCodec<FriendlyByteBuf,Valve> CODEC=StreamCodec.of(
+                (b,v)->b.writeInt(v.token).writeByte(v.action),b->new Valve(b.readInt(),b.readUnsignedByte()));
+        public Type<Valve> type(){return TYPE;}
+    }
+    record Join(int token,int action) implements CustomPacketPayload {
+        static final Type<Join> TYPE=new Type<>(ResourceLocation.parse("runeterra:join_section"));
+        static final StreamCodec<FriendlyByteBuf,Join> CODEC=StreamCodec.of(
+                (b,v)->b.writeInt(v.token).writeByte(v.action),b->new Join(b.readInt(),b.readUnsignedByte()));
+        public Type<Join> type(){return TYPE;}
+    }
     static void register(PayloadRegistrar r){
+        r.playToServer(Join.TYPE,Join.CODEC,(v,c)->SurveyAtlas.join((ServerPlayer)c.player(),v.token,v.action));
+        r.playToServer(Valve.TYPE,Valve.CODEC,(v,c)->Deepworks.valve((ServerPlayer)c.player(),v.token,v.action));
         r.playToServer(Star.TYPE,Star.CODEC,(v,c)->GalleryWalk.chart((ServerPlayer)c.player(),v.token,v.action));
         r.playToClient(View.TYPE,View.CODEC,(v,c)->SideView.receive(v));
         r.playToServer(Wheel.TYPE,Wheel.CODEC,(w,c)->Sidepaths.wheel((ServerPlayer)c.player(),w.token,w.action));

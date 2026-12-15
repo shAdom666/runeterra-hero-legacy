@@ -1946,6 +1946,83 @@
       "width": 16,
       "depth": 16,
       "gallery": true
+    },
+    {
+      "x": 72,
+      "z": -8,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 72,
+      "z": 8,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 72,
+      "z": 24,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 72,
+      "z": 40,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 88,
+      "z": -8,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 88,
+      "z": 8,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 88,
+      "z": 24,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 88,
+      "z": 40,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 104,
+      "z": 8,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 104,
+      "z": 24,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
+    },
+    {
+      "x": 104,
+      "z": 40,
+      "width": 16,
+      "depth": 16,
+      "wayroad": true
     }
   ],
   "monumental": true

@@ -26,6 +26,8 @@ public final class Runeterra {
             DeferredRegister.create(BuiltInRegistries.ENTITY_TYPE, "runeterra");
     private static final DeferredRegister<ParticleType<?>> PARTICLES =
             DeferredRegister.create(BuiltInRegistries.PARTICLE_TYPE, "runeterra");
+    static final DeferredHolder<ParticleType<?>,SimpleParticleType> PAPER_KITE =
+            PARTICLES.register("paper_kite", () -> new SimpleParticleType(false));
     static final DeferredHolder<ParticleType<?>,SimpleParticleType> SCENT_MOTH =
             PARTICLES.register("scent_moth", () -> new SimpleParticleType(false));
     private static final DeferredRegister.Items ITEMS = DeferredRegister.createItems("runeterra");

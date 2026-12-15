@@ -39,14 +39,15 @@ import net.minecraft.world.level.levelgen.structure.templatesystem.LiquidSetting
 import net.minecraft.world.level.levelgen.structure.templatesystem.StructureProcessorList;
 
 final class MentorEstate extends Structure {
-    private record Section(int x, int z, int width, int depth, boolean adventure, boolean gallery) {
+    private record Section(int x, int z, int width, int depth, boolean adventure, boolean gallery, boolean wayroad) {
         static final Codec<Section> CODEC = RecordCodecBuilder.create(i -> i.group(
                 Codec.intRange(-136,135).fieldOf("x").forGetter(Section::x),
                 Codec.intRange(-136,135).fieldOf("z").forGetter(Section::z),
                 Codec.intRange(1,16).fieldOf("width").forGetter(Section::width),
                 Codec.intRange(1,16).fieldOf("depth").forGetter(Section::depth),
                 Codec.BOOL.optionalFieldOf("adventure", false).forGetter(Section::adventure),
-                Codec.BOOL.optionalFieldOf("gallery", false).forGetter(Section::gallery)
+                Codec.BOOL.optionalFieldOf("gallery", false).forGetter(Section::gallery),
+                Codec.BOOL.optionalFieldOf("wayroad", false).forGetter(Section::wayroad)
         ).apply(i, Section::new));
     }
 
@@ -113,7 +114,7 @@ final class MentorEstate extends Structure {
         if (sections.isEmpty()) {
             var legacy = new ArrayList<Section>();
             for (int z = 0; z < LEGACY_ROWS; z++) for (int x = 0; x < LEGACY_ROWS; x++) {
-                legacy.add(new Section(x * LEGACY_TILE - 50, z * LEGACY_TILE - 50, LEGACY_TILE, LEGACY_TILE, false, false));
+                legacy.add(new Section(x * LEGACY_TILE - 50, z * LEGACY_TILE - 50, LEGACY_TILE, LEGACY_TILE, false, false, false));
                 parts.add(element(layout, x, z));
             }
             this.footprints = List.copyOf(legacy);
@@ -131,7 +132,7 @@ final class MentorEstate extends Structure {
                 parts.add(new EstateSection(location, section.width, sectionHeight, section.depth));
             }
             for (var section : mainHall) {
-                String directory = section.gallery ? "/galleries/" : monumental ? "/megastructures/" : "/halls/";
+                String directory = section.wayroad ? "/wayroads/" : section.gallery ? "/galleries/" : monumental ? "/megastructures/" : "/halls/";
                 var location = layout.withSuffix(directory + section.x + "_" + section.z);
                 parts.add(new EstateSection(location, section.width, sectionHeight, section.depth));
             }
@@ -279,7 +280,7 @@ final class MentorEstate extends Structure {
             while (terrainPieces > 0 && pieces.pieces().get(terrainPieces - 1) instanceof PoolElementStructurePiece piece
                     && piece.getElement() instanceof EstateSection section && (section.templatePath().contains("/approach/")
                     || section.templatePath().contains("/halls/") || section.templatePath().contains("/megastructures/")
-                    || section.templatePath().contains("/galleries/"))) {
+                    || section.templatePath().contains("/wayroads/") || section.templatePath().contains("/galleries/"))) {
                 terrainPieces--;
             }
             for (var moorings : waterfrontLayouts) {
